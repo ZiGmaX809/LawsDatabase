@@ -1,10 +1,10 @@
 {
   "version": "1.0",
-  "generated_at": "2026-06-22T17:35:39.475332",
+  "generated_at": "2026-11-26T10:45:08.259943",
   "statistics": {
-    "total_unique_laws": 2021,
-    "total_versions": 2465,
-    "with_duplicates": 362
+    "total_unique_laws": 2032,
+    "total_versions": 2509,
+    "with_duplicates": 386
   },
   "laws": {
     "中华人民共和国宪法": {
@@ -440,13 +440,25 @@
           "display_name": "消耗臭氧层物质管理条例（2023）",
           "file_path": "",
           "md_path": "markdown/行政法规/行政法规/消耗臭氧层物质管理条例（2023）.md",
-          "is_latest": true,
+          "is_latest": false,
           "processed": true
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-08-08",
+          "bbbs": "ff8081819ff541ea01a0ae8ea0603d55",
+          "title": "消耗臭氧层物质管理条例",
+          "base_name": "消耗臭氧层物质管理条例",
+          "display_name": "消耗臭氧层物质管理条例",
+          "file_path": "docx/行政法规/行政法规/消耗臭氧层物质管理条例_20260808_ff8081819f.docx",
+          "md_path": "markdown/行政法规/行政法规/消耗臭氧层物质管理条例（2026）.md",
+          "is_latest": true,
+          "processed": false
         }
       ],
-      "version_count": 2,
+      "version_count": 3,
       "has_multiple_versions": true,
-      "latest_year": "2023"
+      "latest_year": "2026"
     },
     "国务院关于涉外知识产权纠纷处理的规定": {
       "base_name": "国务院关于涉外知识产权纠纷处理的规定",
@@ -1682,13 +1694,25 @@
           "display_name": "生态环境监测条例",
           "file_path": "",
           "md_path": "markdown/行政法规/行政法规/生态环境监测条例.md",
+          "is_latest": false,
+          "processed": false
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-08-08",
+          "bbbs": "ff8081819ff54a6401a0ae8d4d292634",
+          "title": "生态环境监测条例",
+          "base_name": "生态环境监测条例",
+          "display_name": "生态环境监测条例",
+          "file_path": "docx/行政法规/行政法规/生态环境监测条例_20260808_ff8081819f.docx",
+          "md_path": "markdown/行政法规/行政法规/生态环境监测条例.md",
           "is_latest": true,
           "processed": false
         }
       ],
-      "version_count": 1,
-      "has_multiple_versions": false,
-      "latest_year": "2025"
+      "version_count": 2,
+      "has_multiple_versions": true,
+      "latest_year": "2026"
     },
     "中华人民共和国人类遗传资源管理条例": {
       "base_name": "中华人民共和国人类遗传资源管理条例",
@@ -1748,13 +1772,25 @@
           "display_name": "水库大坝安全管理条例",
           "file_path": "",
           "md_path": "markdown/行政法规/行政法规/水库大坝安全管理条例.md",
+          "is_latest": false,
+          "processed": false
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-01-30",
+          "bbbs": "ff8081819ff541ea01a0ae69be803b79",
+          "title": "水库大坝安全管理条例",
+          "base_name": "水库大坝安全管理条例",
+          "display_name": "水库大坝安全管理条例",
+          "file_path": "docx/行政法规/行政法规/水库大坝安全管理条例_20260130_ff8081819f.docx",
+          "md_path": "markdown/行政法规/行政法规/水库大坝安全管理条例.md",
           "is_latest": true,
           "processed": false
         }
       ],
-      "version_count": 1,
-      "has_multiple_versions": false,
-      "latest_year": "2018"
+      "version_count": 2,
+      "has_multiple_versions": true,
+      "latest_year": "2026"
     },
     "中华人民共和国企业所得税法实施条例": {
       "base_name": "中华人民共和国企业所得税法实施条例",
@@ -2072,13 +2108,25 @@
           "display_name": "中华人民共和国道路运输条例（2023）",
           "file_path": "",
           "md_path": "markdown/行政法规/行政法规/中华人民共和国道路运输条例（2023）.md",
-          "is_latest": true,
+          "is_latest": false,
           "processed": true
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-01-30",
+          "bbbs": "ff8081819ff54ab801a0ae6d55d22b6e",
+          "title": "中华人民共和国道路运输条例",
+          "base_name": "中华人民共和国道路运输条例",
+          "display_name": "中华人民共和国道路运输条例",
+          "file_path": "docx/行政法规/行政法规/中华人民共和国道路运输条例_20260130_ff8081819f.docx",
+          "md_path": "markdown/行政法规/行政法规/中华人民共和国道路运输条例（2026）.md",
+          "is_latest": true,
+          "processed": false
         }
       ],
-      "version_count": 3,
+      "version_count": 4,
       "has_multiple_versions": true,
-      "latest_year": "2023"
+      "latest_year": "2026"
     },
     "导游人员管理条例": {
       "base_name": "导游人员管理条例",
@@ -4136,13 +4184,25 @@
           "display_name": "全国污染源普查条例",
           "file_path": "",
           "md_path": "markdown/行政法规/行政法规/全国污染源普查条例.md",
+          "is_latest": false,
+          "processed": false
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-08-08",
+          "bbbs": "ff8081819ff54ab801a0ae8cb4462d0e",
+          "title": "全国污染源普查条例",
+          "base_name": "全国污染源普查条例",
+          "display_name": "全国污染源普查条例",
+          "file_path": "docx/行政法规/行政法规/全国污染源普查条例_20260808_ff8081819f.docx",
+          "md_path": "markdown/行政法规/行政法规/全国污染源普查条例.md",
           "is_latest": true,
           "processed": false
         }
       ],
-      "version_count": 1,
-      "has_multiple_versions": false,
-      "latest_year": "2019"
+      "version_count": 2,
+      "has_multiple_versions": true,
+      "latest_year": "2026"
     },
     "缔结条约管理办法": {
       "base_name": "缔结条约管理办法",
@@ -4253,7 +4313,7 @@
           "display_name": "病原微生物实验室生物安全管理条例（2024）",
           "file_path": "",
           "md_path": "markdown/行政法规/行政法规/病原微生物实验室生物安全管理条例（2024）.md",
-          "is_latest": true,
+          "is_latest": false,
           "processed": true
         },
         {
@@ -4265,13 +4325,25 @@
           "display_name": "病原微生物实验室生物安全管理条例",
           "file_path": "docx/行政法规/行政法规/病原微生物实验室生物安全管理条例_20241206_ff8081819c.docx",
           "md_path": "markdown/行政法规/行政法规/病原微生物实验室生物安全管理条例（2024）.md",
+          "is_latest": false,
+          "processed": false
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-08-08",
+          "bbbs": "ff8081819ff54a6401a0ae82b53a25a6",
+          "title": "病原微生物实验室生物安全管理条例",
+          "base_name": "病原微生物实验室生物安全管理条例",
+          "display_name": "病原微生物实验室生物安全管理条例",
+          "file_path": "docx/行政法规/行政法规/病原微生物实验室生物安全管理条例_20260808_ff8081819f.docx",
+          "md_path": "markdown/行政法规/行政法规/病原微生物实验室生物安全管理条例（2026）.md",
           "is_latest": true,
           "processed": false
         }
       ],
-      "version_count": 3,
+      "version_count": 4,
       "has_multiple_versions": true,
-      "latest_year": "2024"
+      "latest_year": "2026"
     },
     "中华人民共和国计量法实施细则": {
       "base_name": "中华人民共和国计量法实施细则",
@@ -4319,13 +4391,25 @@
           "display_name": "城市绿化条例",
           "file_path": "",
           "md_path": "markdown/行政法规/行政法规/城市绿化条例.md",
+          "is_latest": false,
+          "processed": false
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-01-30",
+          "bbbs": "ff8081819ff541ea01a0ae6370e43ad3",
+          "title": "城市绿化条例",
+          "base_name": "城市绿化条例",
+          "display_name": "城市绿化条例",
+          "file_path": "docx/行政法规/行政法规/城市绿化条例_20260130_ff8081819f.docx",
+          "md_path": "markdown/行政法规/行政法规/城市绿化条例.md",
           "is_latest": true,
           "processed": false
         }
       ],
-      "version_count": 1,
-      "has_multiple_versions": false,
-      "latest_year": "2017"
+      "version_count": 2,
+      "has_multiple_versions": true,
+      "latest_year": "2026"
     },
     "中华人民共和国保守国家秘密法实施条例": {
       "base_name": "中华人民共和国保守国家秘密法实施条例",
@@ -4406,13 +4490,25 @@
           "display_name": "植物检疫条例",
           "file_path": "",
           "md_path": "markdown/行政法规/行政法规/植物检疫条例.md",
+          "is_latest": false,
+          "processed": false
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-01-30",
+          "bbbs": "ff8081819ff54ab801a0ae6a736b2ae6",
+          "title": "植物检疫条例",
+          "base_name": "植物检疫条例",
+          "display_name": "植物检疫条例",
+          "file_path": "docx/行政法规/行政法规/植物检疫条例_20260130_ff8081819f.docx",
+          "md_path": "markdown/行政法规/行政法规/植物检疫条例.md",
           "is_latest": true,
           "processed": false
         }
       ],
-      "version_count": 1,
-      "has_multiple_versions": false,
-      "latest_year": "2017"
+      "version_count": 2,
+      "has_multiple_versions": true,
+      "latest_year": "2026"
     },
     "中华人民共和国陆生野生动物保护实施条例": {
       "base_name": "中华人民共和国陆生野生动物保护实施条例",
@@ -4514,13 +4610,25 @@
           "display_name": "快递暂行条例（2025）",
           "file_path": "",
           "md_path": "markdown/行政法规/行政法规/快递暂行条例（2025）.md",
-          "is_latest": true,
+          "is_latest": false,
           "processed": true
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-08-08",
+          "bbbs": "ff8081819ff54ab801a0ae8a46022cf8",
+          "title": "快递暂行条例",
+          "base_name": "快递暂行条例",
+          "display_name": "快递暂行条例",
+          "file_path": "docx/行政法规/行政法规/快递暂行条例_20260808_ff8081819f.docx",
+          "md_path": "markdown/行政法规/行政法规/快递暂行条例（2026）.md",
+          "is_latest": true,
+          "processed": false
         }
       ],
-      "version_count": 2,
+      "version_count": 3,
       "has_multiple_versions": true,
-      "latest_year": "2025"
+      "latest_year": "2026"
     },
     "企业名称登记管理规定": {
       "base_name": "企业名称登记管理规定",
@@ -4568,13 +4676,25 @@
           "display_name": "中华人民共和国注册建筑师条例",
           "file_path": "",
           "md_path": "markdown/行政法规/行政法规/中华人民共和国注册建筑师条例.md",
+          "is_latest": false,
+          "processed": false
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-01-30",
+          "bbbs": "ff8081819ff541ea01a0ae6f2e813c14",
+          "title": "中华人民共和国注册建筑师条例",
+          "base_name": "中华人民共和国注册建筑师条例",
+          "display_name": "中华人民共和国注册建筑师条例",
+          "file_path": "docx/行政法规/行政法规/中华人民共和国注册建筑师条例_20260130_ff8081819f.docx",
+          "md_path": "markdown/行政法规/行政法规/中华人民共和国注册建筑师条例.md",
           "is_latest": true,
           "processed": false
         }
       ],
-      "version_count": 1,
-      "has_multiple_versions": false,
-      "latest_year": "2019"
+      "version_count": 2,
+      "has_multiple_versions": true,
+      "latest_year": "2026"
     },
     "中华人民共和国招标投标法实施条例": {
       "base_name": "中华人民共和国招标投标法实施条例",
@@ -5627,13 +5747,25 @@
           "display_name": "中华人民共和国进出口商品检验法实施条例（2022）",
           "file_path": "",
           "md_path": "markdown/行政法规/行政法规/中华人民共和国进出口商品检验法实施条例（2022）.md",
-          "is_latest": true,
+          "is_latest": false,
           "processed": true
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-08-08",
+          "bbbs": "ff8081819ff54ab801a0ae8f89192d28",
+          "title": "中华人民共和国进出口商品检验法实施条例",
+          "base_name": "中华人民共和国进出口商品检验法实施条例",
+          "display_name": "中华人民共和国进出口商品检验法实施条例",
+          "file_path": "docx/行政法规/行政法规/中华人民共和国进出口商品检验法实施条例_20260808_ff8081819f.docx",
+          "md_path": "markdown/行政法规/行政法规/中华人民共和国进出口商品检验法实施条例（2026）.md",
+          "is_latest": true,
+          "processed": false
         }
       ],
-      "version_count": 2,
+      "version_count": 3,
       "has_multiple_versions": true,
-      "latest_year": "2022"
+      "latest_year": "2026"
     },
     "人力资源市场暂行条例": {
       "base_name": "人力资源市场暂行条例",
@@ -6401,13 +6533,25 @@
           "display_name": "住房公积金管理条例",
           "file_path": "",
           "md_path": "markdown/行政法规/行政法规/住房公积金管理条例.md",
+          "is_latest": false,
+          "processed": false
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-08-10",
+          "bbbs": "ff8081819ff54a6401a01df735565134",
+          "title": "住房公积金管理条例",
+          "base_name": "住房公积金管理条例",
+          "display_name": "住房公积金管理条例",
+          "file_path": "docx/行政法规/行政法规/住房公积金管理条例_20260810_ff8081819f.docx",
+          "md_path": "markdown/行政法规/行政法规/住房公积金管理条例.md",
           "is_latest": true,
           "processed": false
         }
       ],
-      "version_count": 1,
-      "has_multiple_versions": false,
-      "latest_year": "2019"
+      "version_count": 2,
+      "has_multiple_versions": true,
+      "latest_year": "2026"
     },
     "国有企业管理人员处分条例": {
       "base_name": "国有企业管理人员处分条例",
@@ -6530,13 +6674,25 @@
           "display_name": "碳排放权交易管理暂行条例",
           "file_path": "",
           "md_path": "markdown/行政法规/行政法规/碳排放权交易管理暂行条例.md",
+          "is_latest": false,
+          "processed": false
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-08-08",
+          "bbbs": "ff8081819ff54a6401a0ae8df6842641",
+          "title": "碳排放权交易管理暂行条例",
+          "base_name": "碳排放权交易管理暂行条例",
+          "display_name": "碳排放权交易管理暂行条例",
+          "file_path": "docx/行政法规/行政法规/碳排放权交易管理暂行条例_20260808_ff8081819f.docx",
+          "md_path": "markdown/行政法规/行政法规/碳排放权交易管理暂行条例.md",
           "is_latest": true,
           "processed": false
         }
       ],
-      "version_count": 1,
-      "has_multiple_versions": false,
-      "latest_year": "2024"
+      "version_count": 2,
+      "has_multiple_versions": true,
+      "latest_year": "2026"
     },
     "中华人民共和国消防救援衔标志式样和佩带办法": {
       "base_name": "中华人民共和国消防救援衔标志式样和佩带办法",
@@ -6941,7 +7097,7 @@
           "display_name": "中华人民共和国标准化法实施条例（2024）",
           "file_path": "",
           "md_path": "markdown/行政法规/行政法规/中华人民共和国标准化法实施条例（2024）.md",
-          "is_latest": true,
+          "is_latest": false,
           "processed": true
         },
         {
@@ -6953,13 +7109,25 @@
           "display_name": "中华人民共和国标准化法实施条例",
           "file_path": "docx/行政法规/行政法规/中华人民共和国标准化法实施条例_20240310_ff8081819c.docx",
           "md_path": "markdown/行政法规/行政法规/中华人民共和国标准化法实施条例（2024）.md",
+          "is_latest": false,
+          "processed": false
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-01-30",
+          "bbbs": "ff8081819ff54ab801a0ae6c81b32b4a",
+          "title": "中华人民共和国标准化法实施条例",
+          "base_name": "中华人民共和国标准化法实施条例",
+          "display_name": "中华人民共和国标准化法实施条例",
+          "file_path": "docx/行政法规/行政法规/中华人民共和国标准化法实施条例_20260130_ff8081819f.docx",
+          "md_path": "markdown/行政法规/行政法规/中华人民共和国标准化法实施条例（2026）.md",
           "is_latest": true,
           "processed": false
         }
       ],
-      "version_count": 3,
+      "version_count": 4,
       "has_multiple_versions": true,
-      "latest_year": "2024"
+      "latest_year": "2026"
     },
     "电力供应与使用条例": {
       "base_name": "电力供应与使用条例",
@@ -7133,13 +7301,25 @@
           "display_name": "地下水管理条例",
           "file_path": "",
           "md_path": "markdown/行政法规/行政法规/地下水管理条例.md",
+          "is_latest": false,
+          "processed": false
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-08-08",
+          "bbbs": "ff8081819ff54ab801a0ae861e042cd0",
+          "title": "地下水管理条例",
+          "base_name": "地下水管理条例",
+          "display_name": "地下水管理条例",
+          "file_path": "docx/行政法规/行政法规/地下水管理条例_20260808_ff8081819f.docx",
+          "md_path": "markdown/行政法规/行政法规/地下水管理条例.md",
           "is_latest": true,
           "processed": false
         }
       ],
-      "version_count": 1,
-      "has_multiple_versions": false,
-      "latest_year": "2021"
+      "version_count": 2,
+      "has_multiple_versions": true,
+      "latest_year": "2026"
     },
     "志愿服务条例": {
       "base_name": "志愿服务条例",
@@ -7292,13 +7472,25 @@
           "display_name": "中华人民共和国河道管理条例",
           "file_path": "",
           "md_path": "markdown/行政法规/行政法规/中华人民共和国河道管理条例.md",
+          "is_latest": false,
+          "processed": false
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-01-30",
+          "bbbs": "ff8081819ff54a6401a0ae6e3d322483",
+          "title": "中华人民共和国河道管理条例",
+          "base_name": "中华人民共和国河道管理条例",
+          "display_name": "中华人民共和国河道管理条例",
+          "file_path": "docx/行政法规/行政法规/中华人民共和国河道管理条例_20260130_ff8081819f.docx",
+          "md_path": "markdown/行政法规/行政法规/中华人民共和国河道管理条例.md",
           "is_latest": true,
           "processed": false
         }
       ],
-      "version_count": 1,
-      "has_multiple_versions": false,
-      "latest_year": "2018"
+      "version_count": 2,
+      "has_multiple_versions": true,
+      "latest_year": "2026"
     },
     "中华人民共和国外资银行管理条例": {
       "base_name": "中华人民共和国外资银行管理条例",
@@ -8726,13 +8918,25 @@
           "display_name": "集成电路布图设计保护条例",
           "file_path": "",
           "md_path": "markdown/行政法规/行政法规/集成电路布图设计保护条例.md",
+          "is_latest": false,
+          "processed": false
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-07-23",
+          "bbbs": "ff8081819fad4019019fd11735b22e26",
+          "title": "集成电路布图设计保护条例",
+          "base_name": "集成电路布图设计保护条例",
+          "display_name": "集成电路布图设计保护条例",
+          "file_path": "docx/行政法规/行政法规/集成电路布图设计保护条例_20260723_ff8081819f.docx",
+          "md_path": "markdown/行政法规/行政法规/集成电路布图设计保护条例.md",
           "is_latest": true,
           "processed": false
         }
       ],
-      "version_count": 1,
-      "has_multiple_versions": false,
-      "latest_year": "2001"
+      "version_count": 2,
+      "has_multiple_versions": true,
+      "latest_year": "2026"
     },
     "金融违法行为处罚办法": {
       "base_name": "金融违法行为处罚办法",
@@ -8936,13 +9140,25 @@
           "display_name": "城镇排水与污水处理条例",
           "file_path": "",
           "md_path": "markdown/行政法规/行政法规/城镇排水与污水处理条例.md",
+          "is_latest": false,
+          "processed": false
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-08-08",
+          "bbbs": "ff8081819ff541ea01a0ae8472293d0a",
+          "title": "城镇排水与污水处理条例",
+          "base_name": "城镇排水与污水处理条例",
+          "display_name": "城镇排水与污水处理条例",
+          "file_path": "docx/行政法规/行政法规/城镇排水与污水处理条例_20260808_ff8081819f.docx",
+          "md_path": "markdown/行政法规/行政法规/城镇排水与污水处理条例.md",
           "is_latest": true,
           "processed": false
         }
       ],
-      "version_count": 1,
-      "has_multiple_versions": false,
-      "latest_year": "2013"
+      "version_count": 2,
+      "has_multiple_versions": true,
+      "latest_year": "2026"
     },
     "水利电力部门电测、热工计量仪表和装置检定、管理的规定": {
       "base_name": "水利电力部门电测、热工计量仪表和装置检定、管理的规定",
@@ -8999,13 +9215,25 @@
           "display_name": "民用建筑节能条例",
           "file_path": "",
           "md_path": "markdown/行政法规/行政法规/民用建筑节能条例.md",
+          "is_latest": false,
+          "processed": false
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-08-08",
+          "bbbs": "ff8081819ff541ea01a0ae8b0cef3d39",
+          "title": "民用建筑节能条例",
+          "base_name": "民用建筑节能条例",
+          "display_name": "民用建筑节能条例",
+          "file_path": "docx/行政法规/行政法规/民用建筑节能条例_20260808_ff8081819f.docx",
+          "md_path": "markdown/行政法规/行政法规/民用建筑节能条例.md",
           "is_latest": true,
           "processed": false
         }
       ],
-      "version_count": 1,
-      "has_multiple_versions": false,
-      "latest_year": "2008"
+      "version_count": 2,
+      "has_multiple_versions": true,
+      "latest_year": "2026"
     },
     "广告管理条例": {
       "base_name": "广告管理条例",
@@ -9083,13 +9311,25 @@
           "display_name": "森林病虫害防治条例",
           "file_path": "",
           "md_path": "markdown/行政法规/行政法规/森林病虫害防治条例.md",
+          "is_latest": false,
+          "processed": false
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-01-30",
+          "bbbs": "ff8081819ff54a6401a0ae6830f323b0",
+          "title": "森林病虫害防治条例",
+          "base_name": "森林病虫害防治条例",
+          "display_name": "森林病虫害防治条例",
+          "file_path": "docx/行政法规/行政法规/森林病虫害防治条例_20260130_ff8081819f.docx",
+          "md_path": "markdown/行政法规/行政法规/森林病虫害防治条例.md",
           "is_latest": true,
           "processed": false
         }
       ],
-      "version_count": 1,
-      "has_multiple_versions": false,
-      "latest_year": "1989"
+      "version_count": 2,
+      "has_multiple_versions": true,
+      "latest_year": "2026"
     },
     "中华人民共和国海关对出口加工区监管的暂行办法": {
       "base_name": "中华人民共和国海关对出口加工区监管的暂行办法",
@@ -10439,13 +10679,25 @@
           "display_name": "电力安全事故应急处置和调查处理条例",
           "file_path": "",
           "md_path": "markdown/行政法规/行政法规/电力安全事故应急处置和调查处理条例.md",
+          "is_latest": false,
+          "processed": false
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-08-30",
+          "bbbs": "ff8081819ff541ea01a07eb41e2709fb",
+          "title": "电力安全事故应急处置和调查处理条例",
+          "base_name": "电力安全事故应急处置和调查处理条例",
+          "display_name": "电力安全事故应急处置和调查处理条例",
+          "file_path": "docx/行政法规/行政法规/电力安全事故应急处置和调查处理条例_20260830_ff8081819f.docx",
+          "md_path": "markdown/行政法规/行政法规/电力安全事故应急处置和调查处理条例.md",
           "is_latest": true,
           "processed": false
         }
       ],
-      "version_count": 1,
-      "has_multiple_versions": false,
-      "latest_year": "2011"
+      "version_count": 2,
+      "has_multiple_versions": true,
+      "latest_year": "2026"
     },
     "基础测绘条例": {
       "base_name": "基础测绘条例",
@@ -11690,13 +11942,25 @@
           "display_name": "风景名胜区条例",
           "file_path": "",
           "md_path": "markdown/行政法规/行政法规/风景名胜区条例.md",
+          "is_latest": false,
+          "processed": false
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-01-30",
+          "bbbs": "ff8081819ff54ab801a0ae67585e2a9c",
+          "title": "风景名胜区条例",
+          "base_name": "风景名胜区条例",
+          "display_name": "风景名胜区条例",
+          "file_path": "docx/行政法规/行政法规/风景名胜区条例_20260130_ff8081819f.docx",
+          "md_path": "markdown/行政法规/行政法规/风景名胜区条例.md",
           "is_latest": true,
           "processed": false
         }
       ],
-      "version_count": 1,
-      "has_multiple_versions": false,
-      "latest_year": "2016"
+      "version_count": 2,
+      "has_multiple_versions": true,
+      "latest_year": "2026"
     },
     "村庄和集镇规划建设管理条例": {
       "base_name": "村庄和集镇规划建设管理条例",
@@ -11732,13 +11996,25 @@
           "display_name": "中华人民共和国审计法实施条例",
           "file_path": "",
           "md_path": "markdown/行政法规/行政法规/中华人民共和国审计法实施条例.md",
+          "is_latest": false,
+          "processed": false
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-09-19",
+          "bbbs": "ff8081819ff54a6401a0e6c0c9083735",
+          "title": "中华人民共和国审计法实施条例",
+          "base_name": "中华人民共和国审计法实施条例",
+          "display_name": "中华人民共和国审计法实施条例",
+          "file_path": "docx/行政法规/行政法规/中华人民共和国审计法实施条例_20260919_ff8081819f.docx",
+          "md_path": "markdown/行政法规/行政法规/中华人民共和国审计法实施条例.md",
           "is_latest": true,
           "processed": false
         }
       ],
-      "version_count": 1,
-      "has_multiple_versions": false,
-      "latest_year": "2010"
+      "version_count": 2,
+      "has_multiple_versions": true,
+      "latest_year": "2026"
     },
     "人民警察警衔标志式样和佩带办法": {
       "base_name": "人民警察警衔标志式样和佩带办法",
@@ -14315,13 +14591,25 @@
           "display_name": "黄河水量调度条例",
           "file_path": "",
           "md_path": "markdown/行政法规/行政法规/黄河水量调度条例.md",
+          "is_latest": false,
+          "processed": false
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-08-08",
+          "bbbs": "ff8081819ff541ea01a0ae87ec833d1c",
+          "title": "黄河水量调度条例",
+          "base_name": "黄河水量调度条例",
+          "display_name": "黄河水量调度条例",
+          "file_path": "docx/行政法规/行政法规/黄河水量调度条例_20260808_ff8081819f.docx",
+          "md_path": "markdown/行政法规/行政法规/黄河水量调度条例.md",
           "is_latest": true,
           "processed": false
         }
       ],
-      "version_count": 1,
-      "has_multiple_versions": false,
-      "latest_year": "2006"
+      "version_count": 2,
+      "has_multiple_versions": true,
+      "latest_year": "2026"
     },
     "教育督导条例": {
       "base_name": "教育督导条例",
@@ -15785,13 +16073,25 @@
           "display_name": "南水北调工程供用水管理条例",
           "file_path": "",
           "md_path": "markdown/行政法规/行政法规/南水北调工程供用水管理条例.md",
+          "is_latest": false,
+          "processed": false
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-08-08",
+          "bbbs": "ff8081819ff54a6401a0ae8bd2772622",
+          "title": "南水北调工程供用水管理条例",
+          "base_name": "南水北调工程供用水管理条例",
+          "display_name": "南水北调工程供用水管理条例",
+          "file_path": "docx/行政法规/行政法规/南水北调工程供用水管理条例_20260808_ff8081819f.docx",
+          "md_path": "markdown/行政法规/行政法规/南水北调工程供用水管理条例.md",
           "is_latest": true,
           "processed": false
         }
       ],
-      "version_count": 1,
-      "has_multiple_versions": false,
-      "latest_year": "2014"
+      "version_count": 2,
+      "has_multiple_versions": true,
+      "latest_year": "2026"
     },
     "中华人民共和国民用核设施安全监督管理条例": {
       "base_name": "中华人民共和国民用核设施安全监督管理条例",
@@ -16121,13 +16421,25 @@
           "display_name": "基金会管理条例",
           "file_path": "",
           "md_path": "markdown/行政法规/行政法规/基金会管理条例.md",
+          "is_latest": false,
+          "processed": false
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-10-13",
+          "bbbs": "ff808181a1cf04ce01a1e8569ee15eaf",
+          "title": "基金会管理条例",
+          "base_name": "基金会管理条例",
+          "display_name": "基金会管理条例",
+          "file_path": "docx/行政法规/行政法规/基金会管理条例_20261013_ff808181a1.docx",
+          "md_path": "markdown/行政法规/行政法规/基金会管理条例.md",
           "is_latest": true,
           "processed": false
         }
       ],
-      "version_count": 1,
-      "has_multiple_versions": false,
-      "latest_year": "2004"
+      "version_count": 2,
+      "has_multiple_versions": true,
+      "latest_year": "2026"
     },
     "中国人民武装警察部队实行警官警衔制度的具体办法": {
       "base_name": "中国人民武装警察部队实行警官警衔制度的具体办法",
@@ -17123,13 +17435,25 @@
           "display_name": "最高人民法院关于审理生态环境损害赔偿案件的若干规定（试行）（2020）",
           "file_path": "",
           "md_path": "markdown/司法解释/司法解释/最高人民法院关于审理生态环境损害赔偿案件的若干规定（试行）.md",
-          "is_latest": true,
+          "is_latest": false,
           "processed": true
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-08-05",
+          "bbbs": "ff808181a0bc9b0a01a0cda1104c57df",
+          "title": "最高人民法院关于审理生态环境损害赔偿案件的若干规定（试行）",
+          "base_name": "最高人民法院关于审理生态环境损害赔偿案件的若干规定（试行）",
+          "display_name": "最高人民法院关于审理生态环境损害赔偿案件的若干规定（试行）",
+          "file_path": "docx/司法解释/司法解释/最高人民法院关于审理生态环境损害赔偿案件的若干规定（试行）_20260805_ff808181a0.docx",
+          "md_path": "markdown/司法解释/司法解释/最高人民法院关于审理生态环境损害赔偿案件的若干规定（试行）.md",
+          "is_latest": true,
+          "processed": false
         }
       ],
-      "version_count": 2,
+      "version_count": 3,
       "has_multiple_versions": true,
-      "latest_year": "2020"
+      "latest_year": "2026"
     },
     "最高人民法院关于在国有资本控股、参股的股份有限公司中从事管理工作的人员利用职务便利非法占有本公司财物如何定罪问题的批复": {
       "base_name": "最高人民法院关于在国有资本控股、参股的股份有限公司中从事管理工作的人员利用职务便利非法占有本公司财物如何定罪问题的批复",
@@ -18632,13 +18956,25 @@
           "display_name": "最高人民法院关于生态环境侵权民事诉讼证据的若干规定",
           "file_path": "",
           "md_path": "markdown/司法解释/司法解释/最高人民法院关于生态环境侵权民事诉讼证据的若干规定.md",
+          "is_latest": false,
+          "processed": false
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-08-05",
+          "bbbs": "ff808181a0bc9b0a01a0e73eb2092855",
+          "title": "最高人民法院关于生态环境侵权民事诉讼证据的若干规定",
+          "base_name": "最高人民法院关于生态环境侵权民事诉讼证据的若干规定",
+          "display_name": "最高人民法院关于生态环境侵权民事诉讼证据的若干规定",
+          "file_path": "docx/司法解释/司法解释/最高人民法院关于生态环境侵权民事诉讼证据的若干规定_20260805_ff808181a0.docx",
+          "md_path": "markdown/司法解释/司法解释/最高人民法院关于生态环境侵权民事诉讼证据的若干规定.md",
           "is_latest": true,
           "processed": false
         }
       ],
-      "version_count": 1,
-      "has_multiple_versions": false,
-      "latest_year": "2023"
+      "version_count": 2,
+      "has_multiple_versions": true,
+      "latest_year": "2026"
     },
     "最高人民法院关于审理技术合同纠纷案件适用法律若干问题的解释": {
       "base_name": "最高人民法院关于审理技术合同纠纷案件适用法律若干问题的解释",
@@ -20414,13 +20750,25 @@
           "display_name": "最高人民法院关于审理船舶油污损害赔偿纠纷案件若干问题的规定（2020）",
           "file_path": "",
           "md_path": "markdown/司法解释/司法解释/最高人民法院关于审理船舶油污损害赔偿纠纷案件若干问题的规定.md",
-          "is_latest": true,
+          "is_latest": false,
           "processed": true
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-08-05",
+          "bbbs": "ff8081819ff54a6401a0cd82ab826446",
+          "title": "最高人民法院关于审理船舶油污损害赔偿纠纷案件若干问题的规定",
+          "base_name": "最高人民法院关于审理船舶油污损害赔偿纠纷案件若干问题的规定",
+          "display_name": "最高人民法院关于审理船舶油污损害赔偿纠纷案件若干问题的规定",
+          "file_path": "docx/司法解释/司法解释/最高人民法院关于审理船舶油污损害赔偿纠纷案件若干问题的规定_20260805_ff8081819f.docx",
+          "md_path": "markdown/司法解释/司法解释/最高人民法院关于审理船舶油污损害赔偿纠纷案件若干问题的规定（2026）.md",
+          "is_latest": true,
+          "processed": false
         }
       ],
-      "version_count": 2,
+      "version_count": 3,
       "has_multiple_versions": true,
-      "latest_year": "2020"
+      "latest_year": "2026"
     },
     "最高人民检察院关于对报请批准逮捕的案件可否侦查问题的批复": {
       "base_name": "最高人民检察院关于对报请批准逮捕的案件可否侦查问题的批复",
@@ -21737,13 +22085,25 @@
           "display_name": "最高人民法院关于审理森林资源民事纠纷案件适用法律若干问题的解释",
           "file_path": "",
           "md_path": "markdown/司法解释/司法解释/最高人民法院关于审理森林资源民事纠纷案件适用法律若干问题的解释.md",
+          "is_latest": false,
+          "processed": false
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-08-05",
+          "bbbs": "ff808181a0bc9b0a01a0e731ac3e2817",
+          "title": "最高人民法院关于审理森林资源民事纠纷案件适用法律若干问题的解释",
+          "base_name": "最高人民法院关于审理森林资源民事纠纷案件适用法律若干问题的解释",
+          "display_name": "最高人民法院关于审理森林资源民事纠纷案件适用法律若干问题的解释",
+          "file_path": "docx/司法解释/司法解释/最高人民法院关于审理森林资源民事纠纷案件适用法律若干问题的解释_20260805_ff808181a0.docx",
+          "md_path": "markdown/司法解释/司法解释/最高人民法院关于审理森林资源民事纠纷案件适用法律若干问题的解释.md",
           "is_latest": true,
           "processed": false
         }
       ],
-      "version_count": 1,
-      "has_multiple_versions": false,
-      "latest_year": "2022"
+      "version_count": 2,
+      "has_multiple_versions": true,
+      "latest_year": "2026"
     },
     "最高人民法院、最高人民检察院关于办理侵犯著作权刑事案件中涉及录音录像制品有关问题的批复": {
       "base_name": "最高人民法院、最高人民检察院关于办理侵犯著作权刑事案件中涉及录音录像制品有关问题的批复",
@@ -26123,13 +26483,25 @@
           "display_name": "最高人民法院关于审理生态环境侵权纠纷案件适用惩罚性赔偿的解释",
           "file_path": "",
           "md_path": "markdown/司法解释/司法解释/最高人民法院关于审理生态环境侵权纠纷案件适用惩罚性赔偿的解释.md",
+          "is_latest": false,
+          "processed": false
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-08-05",
+          "bbbs": "ff8081819ff54a6401a0e72ebef03ce9",
+          "title": "最高人民法院关于审理生态环境侵权纠纷案件适用惩罚性赔偿的解释",
+          "base_name": "最高人民法院关于审理生态环境侵权纠纷案件适用惩罚性赔偿的解释",
+          "display_name": "最高人民法院关于审理生态环境侵权纠纷案件适用惩罚性赔偿的解释",
+          "file_path": "docx/司法解释/司法解释/最高人民法院关于审理生态环境侵权纠纷案件适用惩罚性赔偿的解释_20260805_ff8081819f.docx",
+          "md_path": "markdown/司法解释/司法解释/最高人民法院关于审理生态环境侵权纠纷案件适用惩罚性赔偿的解释.md",
           "is_latest": true,
           "processed": false
         }
       ],
-      "version_count": 1,
-      "has_multiple_versions": false,
-      "latest_year": "2022"
+      "version_count": 2,
+      "has_multiple_versions": true,
+      "latest_year": "2026"
     },
     "最高人民法院关于审理民事、行政诉讼中司法赔偿案件适用法律若干问题的解释": {
       "base_name": "最高人民法院关于审理民事、行政诉讼中司法赔偿案件适用法律若干问题的解释",
@@ -28976,13 +29348,25 @@
           "display_name": "最高人民法院关于审理生态环境侵权责任纠纷案件适用法律若干问题的解释",
           "file_path": "",
           "md_path": "markdown/司法解释/司法解释/最高人民法院关于审理生态环境侵权责任纠纷案件适用法律若干问题的解释.md",
+          "is_latest": false,
+          "processed": false
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-08-05",
+          "bbbs": "ff8081819ff54ab801a0e733bb372ead",
+          "title": "最高人民法院关于审理生态环境侵权责任纠纷案件适用法律若干问题的解释",
+          "base_name": "最高人民法院关于审理生态环境侵权责任纠纷案件适用法律若干问题的解释",
+          "display_name": "最高人民法院关于审理生态环境侵权责任纠纷案件适用法律若干问题的解释",
+          "file_path": "docx/司法解释/司法解释/最高人民法院关于审理生态环境侵权责任纠纷案件适用法律若干问题的解释_20260805_ff8081819f.docx",
+          "md_path": "markdown/司法解释/司法解释/最高人民法院关于审理生态环境侵权责任纠纷案件适用法律若干问题的解释.md",
           "is_latest": true,
           "processed": false
         }
       ],
-      "version_count": 1,
-      "has_multiple_versions": false,
-      "latest_year": "2023"
+      "version_count": 2,
+      "has_multiple_versions": true,
+      "latest_year": "2026"
     },
     "最高人民法院印发《关于规范人民法院再审立案的若干意见（试行）》的通知": {
       "base_name": "最高人民法院印发《关于规范人民法院再审立案的若干意见（试行）》的通知",
@@ -39329,13 +39713,25 @@
           "display_name": "中华人民共和国商标法（2019）",
           "file_path": "",
           "md_path": "markdown/法律/法律/中华人民共和国商标法（2019）.md",
-          "is_latest": true,
+          "is_latest": false,
           "processed": true
+        },
+        {
+          "year": "2026",
+          "gbrq": "2026-06-26",
+          "bbbs": "95bb747db54e419184eff06546515826",
+          "title": "中华人民共和国商标法",
+          "base_name": "中华人民共和国商标法",
+          "display_name": "中华人民共和国商标法",
+          "file_path": "docx/法律/法律/中华人民共和国商标法_20260626_95bb747db5.docx",
+          "md_path": "markdown/法律/法律/中华人民共和国商标法.md",
+          "is_latest": true,
+          "processed": false
         }
       ],
-      "version_count": 2,
+      "version_count": 3,
       "has_multiple_versions": true,
-      "latest_year": "2019"
+      "latest_year": "2026"
     },
     "第五届全国人民代表大会常务委员会关于批准《国务院关于职工探亲待遇的规定》的决议": {
       "base_name": "第五届全国人民代表大会常务委员会关于批准《国务院关于职工探亲待遇的规定》的决议",
@@ -47768,6 +48164,237 @@
           "display_name": "最高人民法院关于审理侵害知识产权民事纠纷案件适用惩罚性赔偿的解释",
           "file_path": "docx/司法解释/司法解释/最高人民法院关于审理侵害知识产权民事纠纷案件适用惩罚性赔偿的解释_20260417_ff8081819e.docx",
           "md_path": "markdown/司法解释/司法解释/最高人民法院关于审理侵害知识产权民事纠纷案件适用惩罚性赔偿的解释.md",
+          "is_latest": true,
+          "processed": false
+        }
+      ],
+      "version_count": 1,
+      "has_multiple_versions": false,
+      "latest_year": "2026"
+    },
+    "中医药传统知识保护条例": {
+      "base_name": "中医药传统知识保护条例",
+      "display_name": "中医药传统知识保护条例",
+      "versions": [
+        {
+          "year": "2026",
+          "gbrq": "2026-10-23",
+          "bbbs": "ff808181a144173201a1cea830bb7e40",
+          "title": "中医药传统知识保护条例",
+          "base_name": "中医药传统知识保护条例",
+          "display_name": "中医药传统知识保护条例",
+          "file_path": "docx/行政法规/行政法规/中医药传统知识保护条例_20261023_ff808181a1.docx",
+          "md_path": "markdown/行政法规/行政法规/中医药传统知识保护条例.md",
+          "is_latest": true,
+          "processed": false
+        }
+      ],
+      "version_count": 1,
+      "has_multiple_versions": false,
+      "latest_year": "2026"
+    },
+    "事业单位登记管理条例": {
+      "base_name": "事业单位登记管理条例",
+      "display_name": "事业单位登记管理条例",
+      "versions": [
+        {
+          "year": "2026",
+          "gbrq": "2026-10-17",
+          "bbbs": "ff808181a1440bbc01a18ae4348553da",
+          "title": "事业单位登记管理条例",
+          "base_name": "事业单位登记管理条例",
+          "display_name": "事业单位登记管理条例",
+          "file_path": "docx/行政法规/行政法规/事业单位登记管理条例_20261017_ff808181a1.docx",
+          "md_path": "markdown/行政法规/行政法规/事业单位登记管理条例.md",
+          "is_latest": true,
+          "processed": false
+        }
+      ],
+      "version_count": 1,
+      "has_multiple_versions": false,
+      "latest_year": "2026"
+    },
+    "市场监督管理所条例": {
+      "base_name": "市场监督管理所条例",
+      "display_name": "市场监督管理所条例",
+      "versions": [
+        {
+          "year": "2026",
+          "gbrq": "2026-09-06",
+          "bbbs": "ff808181a1440cda01a1c4492a2640c3",
+          "title": "市场监督管理所条例",
+          "base_name": "市场监督管理所条例",
+          "display_name": "市场监督管理所条例",
+          "file_path": "docx/行政法规/行政法规/市场监督管理所条例_20260906_ff808181a1.docx",
+          "md_path": "markdown/行政法规/行政法规/市场监督管理所条例.md",
+          "is_latest": true,
+          "processed": false
+        }
+      ],
+      "version_count": 1,
+      "has_multiple_versions": false,
+      "latest_year": "2026"
+    },
+    "国务院关于出境入境管理的规定": {
+      "base_name": "国务院关于出境入境管理的规定",
+      "display_name": "国务院关于出境入境管理的规定",
+      "versions": [
+        {
+          "year": "2026",
+          "gbrq": "2026-07-22",
+          "bbbs": "ff8081819fad3f6e019fd114c3ea1aa9",
+          "title": "国务院关于出境入境管理的规定",
+          "base_name": "国务院关于出境入境管理的规定",
+          "display_name": "国务院关于出境入境管理的规定",
+          "file_path": "docx/行政法规/行政法规/国务院关于出境入境管理的规定_20260722_ff8081819f.docx",
+          "md_path": "markdown/行政法规/行政法规/国务院关于出境入境管理的规定.md",
+          "is_latest": true,
+          "processed": false
+        }
+      ],
+      "version_count": 1,
+      "has_multiple_versions": false,
+      "latest_year": "2026"
+    },
+    "退役军人就业创业促进条例": {
+      "base_name": "退役军人就业创业促进条例",
+      "display_name": "退役军人就业创业促进条例",
+      "versions": [
+        {
+          "year": "2026",
+          "gbrq": "2026-06-26",
+          "bbbs": "ff8081819f12cdb7019f20e2bce8514c",
+          "title": "退役军人就业创业促进条例",
+          "base_name": "退役军人就业创业促进条例",
+          "display_name": "退役军人就业创业促进条例",
+          "file_path": "docx/行政法规/行政法规/退役军人就业创业促进条例_20260626_ff8081819f.docx",
+          "md_path": "markdown/行政法规/行政法规/退役军人就业创业促进条例.md",
+          "is_latest": true,
+          "processed": false
+        }
+      ],
+      "version_count": 1,
+      "has_multiple_versions": false,
+      "latest_year": "2026"
+    },
+    "中华人民共和国矿产资源法实施条例": {
+      "base_name": "中华人民共和国矿产资源法实施条例",
+      "display_name": "中华人民共和国矿产资源法实施条例",
+      "versions": [
+        {
+          "year": "2026",
+          "gbrq": "2026-05-15",
+          "bbbs": "ff8081819e48b44c019ef8a2eb573b4e",
+          "title": "中华人民共和国矿产资源法实施条例",
+          "base_name": "中华人民共和国矿产资源法实施条例",
+          "display_name": "中华人民共和国矿产资源法实施条例",
+          "file_path": "docx/行政法规/行政法规/中华人民共和国矿产资源法实施条例_20260515_ff8081819e.docx",
+          "md_path": "markdown/行政法规/行政法规/中华人民共和国矿产资源法实施条例.md",
+          "is_latest": true,
+          "processed": false
+        }
+      ],
+      "version_count": 1,
+      "has_multiple_versions": false,
+      "latest_year": "2026"
+    },
+    "国务院关于产业链供应链安全的规定": {
+      "base_name": "国务院关于产业链供应链安全的规定",
+      "display_name": "国务院关于产业链供应链安全的规定",
+      "versions": [
+        {
+          "year": "2026",
+          "gbrq": "2026-03-31",
+          "bbbs": "ff8081819e48b493019ef8abe4021c0c",
+          "title": "国务院关于产业链供应链安全的规定",
+          "base_name": "国务院关于产业链供应链安全的规定",
+          "display_name": "国务院关于产业链供应链安全的规定",
+          "file_path": "docx/行政法规/行政法规/国务院关于产业链供应链安全的规定_20260331_ff8081819e.docx",
+          "md_path": "markdown/行政法规/行政法规/国务院关于产业链供应链安全的规定.md",
+          "is_latest": true,
+          "processed": false
+        }
+      ],
+      "version_count": 1,
+      "has_multiple_versions": false,
+      "latest_year": "2026"
+    },
+    "最高人民法院关于审理海洋生态环境损害赔偿案件若干问题的规定": {
+      "base_name": "最高人民法院关于审理海洋生态环境损害赔偿案件若干问题的规定",
+      "display_name": "最高人民法院关于审理海洋生态环境损害赔偿案件若干问题的规定",
+      "versions": [
+        {
+          "year": "2026",
+          "gbrq": "2026-08-05",
+          "bbbs": "ff8081819ff54ab801a0cd888e265cb4",
+          "title": "最高人民法院关于审理海洋生态环境损害赔偿案件若干问题的规定",
+          "base_name": "最高人民法院关于审理海洋生态环境损害赔偿案件若干问题的规定",
+          "display_name": "最高人民法院关于审理海洋生态环境损害赔偿案件若干问题的规定",
+          "file_path": "docx/司法解释/司法解释/最高人民法院关于审理海洋生态环境损害赔偿案件若干问题的规定_20260805_ff8081819f.docx",
+          "md_path": "markdown/司法解释/司法解释/最高人民法院关于审理海洋生态环境损害赔偿案件若干问题的规定.md",
+          "is_latest": true,
+          "processed": false
+        }
+      ],
+      "version_count": 1,
+      "has_multiple_versions": false,
+      "latest_year": "2026"
+    },
+    "最高人民法院关于审理生态环境民事公益诉讼案件适用法律若干问题的解释": {
+      "base_name": "最高人民法院关于审理生态环境民事公益诉讼案件适用法律若干问题的解释",
+      "display_name": "最高人民法院关于审理生态环境民事公益诉讼案件适用法律若干问题的解释",
+      "versions": [
+        {
+          "year": "2026",
+          "gbrq": "2026-08-05",
+          "bbbs": "ff808181a0bc9b0a01a0cd86739c573a",
+          "title": "最高人民法院关于审理生态环境民事公益诉讼案件适用法律若干问题的解释",
+          "base_name": "最高人民法院关于审理生态环境民事公益诉讼案件适用法律若干问题的解释",
+          "display_name": "最高人民法院关于审理生态环境民事公益诉讼案件适用法律若干问题的解释",
+          "file_path": "docx/司法解释/司法解释/最高人民法院关于审理生态环境民事公益诉讼案件适用法律若干问题的解释_20260805_ff808181a0.docx",
+          "md_path": "markdown/司法解释/司法解释/最高人民法院关于审理生态环境民事公益诉讼案件适用法律若干问题的解释.md",
+          "is_latest": true,
+          "processed": false
+        }
+      ],
+      "version_count": 1,
+      "has_multiple_versions": false,
+      "latest_year": "2026"
+    },
+    "最高人民法院关于适用《中华人民共和国生态环境法典》时间效力的若干规定": {
+      "base_name": "最高人民法院关于适用《中华人民共和国生态环境法典》时间效力的若干规定",
+      "display_name": "最高人民法院关于适用《中华人民共和国生态环境法典》时间效力的若干规定",
+      "versions": [
+        {
+          "year": "2026",
+          "gbrq": "2026-08-05",
+          "bbbs": "ff8081819ff54a6401a0cd3190f26165",
+          "title": "最高人民法院关于适用《中华人民共和国生态环境法典》时间效力的若干规定",
+          "base_name": "最高人民法院关于适用《中华人民共和国生态环境法典》时间效力的若干规定",
+          "display_name": "最高人民法院关于适用《中华人民共和国生态环境法典》时间效力的若干规定",
+          "file_path": "docx/司法解释/司法解释/最高人民法院关于适用《中华人民共和国生态环境法典》时间效力的若干规定_20260805_ff8081819f.docx",
+          "md_path": "markdown/司法解释/司法解释/最高人民法院关于适用《中华人民共和国生态环境法典》时间效力的若干规定.md",
+          "is_latest": true,
+          "processed": false
+        }
+      ],
+      "version_count": 1,
+      "has_multiple_versions": false,
+      "latest_year": "2026"
+    },
+    "最高人民法院关于事业单位工作人员脱产参加全日制学历教育后违反服务期约定有关问题的批复": {
+      "base_name": "最高人民法院关于事业单位工作人员脱产参加全日制学历教育后违反服务期约定有关问题的批复",
+      "display_name": "最高人民法院关于事业单位工作人员脱产参加全日制学历教育后违反服务期约定有关问题的批复",
+      "versions": [
+        {
+          "year": "2026",
+          "gbrq": "2026-07-29",
+          "bbbs": "ff8081819ff54ab801a0cd2e2c59596f",
+          "title": "最高人民法院关于事业单位工作人员脱产参加全日制学历教育后违反服务期约定有关问题的批复",
+          "base_name": "最高人民法院关于事业单位工作人员脱产参加全日制学历教育后违反服务期约定有关问题的批复",
+          "display_name": "最高人民法院关于事业单位工作人员脱产参加全日制学历教育后违反服务期约定有关问题的批复",
+          "file_path": "docx/司法解释/司法解释/最高人民法院关于事业单位工作人员脱产参加全日制学历教育后违反服务期约定有关问题的批复_20260729_ff8081819f.docx",
+          "md_path": "markdown/司法解释/司法解释/最高人民法院关于事业单位工作人员脱产参加全日制学历教育后违反服务期约定有关问题的批复.md",
           "is_latest": true,
           "processed": false
         }

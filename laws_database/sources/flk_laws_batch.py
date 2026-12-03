@@ -15,21 +15,158 @@ self.logger / self.downloaded_files / self.versions_db_file 等），故以 mixi
 import json
 import os
 import random
+import re
 import shutil
 import time
 from pathlib import Path
 from typing import Dict, List
 
-from laws_database.sources.flk_docx_converter import convert_docx_to_markdown
+from laws_database.sources.flk_docx_converter import convert_docx_to_markdown, parse_md_header
 from laws_database.sources.law_versions_db import (
     LawVersionsDB,
     extract_base_name,
     extract_year,
 )
 
+# md/docx 标题里「多版本法律」的年份后缀，如「（2020）」「（2018年修正文本）」，
+# 也兼容空括号「（）」（早期数据在公布日期缺失时的残留形态）。
+# 匹配源 docx 时按去掉后缀的基名比较，与 md 文件名的命名规则（多版本法律
+# 加年份后缀）互为镜像。
+_YEAR_SUFFIX = re.compile(r"（(?:\d{4}(?:年[^）]*)?)?）$")
+
+
+def find_source_docx(md_title: str, md_gbrq: str, md_bbbs: str, docx_root: Path) -> List[Path]:
+    """
+    按（标题基名 + 公布日期 + 唯一标识前 10 位）为一份 md 回溯源 docx。
+
+    docx 文件名格式为 ``<标题>_<公布日期8位>_<唯一标识前10位>.docx``
+    （公布日期为空时中间段为空，即双下划线形态）；md 标题可能带年份后缀
+    （多版本法律），按去后缀的基名比较。
+
+    Args:
+        md_title: md 头部回读的标题（可带「（YYYY…）」后缀）。
+        md_gbrq: md 头部回读的公布日期（「2022-03-22」或「未知」）。
+        md_bbbs: md 头部回读的唯一标识（取前 10 位参与匹配）。
+        docx_root: docx 源目录（递归遍历）。
+
+    Returns:
+        命中的 docx 路径列表：0 个表示无源、多个表示有重名歧义，
+        由调用方分别处理（跳过，不猜测）。
+    """
+    base = _YEAR_SUFFIX.sub("", md_title).strip()
+    # md 的公布日期归一为 docx 文件名中的 8 位形态；「未知」对应空段。
+    # 老版本转换器曾把缺失值写成字符串 "None"（头部原样保留），同样视为空。
+    gbrq8 = "" if md_gbrq in ("未知", "None") else md_gbrq.replace("-", "")
+    bbbs10 = md_bbbs[:10]
+
+    hits = []
+    for docx_file in docx_root.rglob("*.docx"):
+        parts = docx_file.stem.rsplit("_", 2)
+        if len(parts) != 3:
+            continue
+        title_part, gbrq_part, bbbs_part = parts
+        # 老数据标题可能带尾部空格（脏元数据），基名比较前统一去除
+        if _YEAR_SUFFIX.sub("", title_part).strip() == base and gbrq_part == gbrq8 and bbbs_part == bbbs10:
+            hits.append(docx_file)
+    return hits
+
 
 class FLKBatchOps:
     """FLKDownloader 的批处理操作 mixin（不单独实例化，由 FLKDownloader 继承）。"""
+
+    def reconvert_markdown_files(self, md_dir: Path = None, docx_dir: Path = None, dry_run: bool = False) -> Dict:
+        """
+        就地重转换：用当前转换器算法重写已有 md 的正文部分。
+
+        与 :meth:`convert_existing_docx` 的区别：本方法**跳过已存在文件**的
+        限制不存在，它就是用来覆盖重写已有 md 的——但只重写正文，
+        头部元数据从现有 md 回读并做逐字节校验，任何头部变化立即回滚。
+
+        流程（每个 md）：
+          1. :func:`~laws_database.sources.flk_docx_converter.parse_md_header`
+             回读头部；失败则跳过；
+          2. :func:`find_source_docx` 按（标题基名 + 公布日期 + 唯一标识前
+             10 位）回溯源 docx；0 个候选跳过、多个候选跳过（不猜测）；
+          3. 转换到 ``.md.tmp`` 临时文件；
+          4. 临时文件头部与原 md 头部逐字节比对——不一致立即回滚并计数；
+          5. 一致则 ``os.replace`` 原子替换原文件。
+
+        Args:
+            md_dir: markdown 目录，默认 output_dir/markdown。
+            docx_dir: docx 源目录，默认 output_dir/docx。
+            dry_run: 预览模式——只统计将被处理的文件，不写任何内容。
+
+        Returns:
+            统计 dict（total/converted/would_convert/skipped_*/failed）。
+        """
+        if md_dir is None:
+            md_dir = self.output_dir / "markdown"
+        if docx_dir is None:
+            docx_dir = self.output_dir / "docx"
+        stats = {
+            "total": 0,
+            "converted": 0,
+            "would_convert": 0,
+            "skipped_no_source": 0,
+            "skipped_ambiguous": 0,
+            "skipped_bad_header": 0,
+            "head_mismatch_rolled_back": 0,
+            "failed": 0,
+        }
+
+        md_files = sorted(md_dir.rglob("*.md")) if md_dir.exists() else []
+        if not md_files:
+            self.log("没有找到md文件")
+            return stats
+        self.log(f"{'[预览] ' if dry_run else ''}就地重转换: {md_files.__len__()} 个md文件, 源目录 {docx_dir}")
+
+        for md_file in md_files:
+            stats["total"] += 1
+            text = md_file.read_text(encoding="utf-8", newline="")
+            info = parse_md_header(text)
+            if info is None:
+                stats["skipped_bad_header"] += 1
+                self.log(f"跳过（头部无法回读）: {md_file.name}")
+                continue
+
+            candidates = find_source_docx(info["title"], info["gbrq"], info["bbbs"], docx_dir)
+            if not candidates:
+                stats["skipped_no_source"] += 1
+                self.log(f"跳过（无源docx）: {md_file.name}")
+                continue
+            if len(candidates) > 1:
+                stats["skipped_ambiguous"] += 1
+                self.log(f"跳过（源docx不唯一，共{len(candidates)}个）: {md_file.name}")
+                continue
+
+            if dry_run:
+                stats["would_convert"] += 1
+                continue
+
+            # 转换到同目录临时文件，头部校验通过后才原子替换
+            tmp_file = md_file.with_name(md_file.name + ".tmp")
+            ok = convert_docx_to_markdown(candidates[0], tmp_file, info, self.logger)
+            if not ok:
+                stats["failed"] += 1
+                self.log(f"转换失败: {md_file.name}")
+                tmp_file.unlink(missing_ok=True)
+                continue
+            new_text = tmp_file.read_text(encoding="utf-8", newline="")
+            if new_text.partition("## 正文\n\n")[0] != text.partition("## 正文\n\n")[0]:
+                stats["head_mismatch_rolled_back"] += 1
+                self.log(f"回滚（头部变化）: {md_file.name}")
+                tmp_file.unlink()
+                continue
+            os.replace(tmp_file, md_file)
+            stats["converted"] += 1
+
+        self.log(
+            f"就地重转换完成: 共{stats['total']} 转换{stats['converted']} "
+            f"{'预览' if dry_run else ''}{stats['would_convert']} 无源{stats['skipped_no_source']} "
+            f"多义{stats['skipped_ambiguous']} 坏头部{stats['skipped_bad_header']} "
+            f"回滚{stats['head_mismatch_rolled_back']} 失败{stats['failed']}"
+        )
+        return stats
 
     def convert_existing_docx(self, docx_dir: Path = None, md_dir: Path = None) -> Dict:
         """

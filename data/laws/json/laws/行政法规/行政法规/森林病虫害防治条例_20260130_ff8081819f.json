@@ -1,0 +1,73 @@
+{
+  "bbbs": "ff8081819ff54a6401a0ae6830f323b0",
+  "title": "森林病虫害防治条例",
+  "gbrq": "2026-01-30",
+  "sxrq": "2026-03-20",
+  "sxx": 3,
+  "zdjgName": "国务院",
+  "flxz": "行政法规",
+  "zdjgCodeId": 120,
+  "flfgCodeId": 210,
+  "detail": {
+    "bbbs": "ff8081819ff54a6401a0ae6830f323b0",
+    "ossFile": {
+      "ossWordPath": "prod/20260130/fd77b57a3c8142a4bb96ea2a138f6366.docx",
+      "ossWordOfdPath": "prod/20260130/fd77b57a3c8142a4bb96ea2a138f6366.ofd",
+      "ossWordOfdSize": 117001,
+      "ossPdfPath": null,
+      "ossPdfOfdPath": null,
+      "ossPdfOfdSize": null
+    },
+    "xgwj": [],
+    "lsyg": [
+      {
+        "bbbs": "ff8081819ff54a6401a0ae6830f323b0",
+        "title": "森林病虫害防治条例",
+        "gbrq": "2026-01-30",
+        "highLight": true
+      },
+      {
+        "bbbs": "ff8080816f3e98bd016f42008c8002b5",
+        "title": "森林病虫害防治条例",
+        "gbrq": "1989-12-18",
+        "highLight": false
+      }
+    ],
+    "xgzl": [
+      {
+        "fileId": "63cb4cc8a7fc4a10a929d6b5e79c6b48",
+        "title": "中华人民共和国国务院令第829号",
+        "titleHighLight": null,
+        "busiType": "国务院令",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "3e019faaab2e4f7a8e18223b698297ad",
+        "title": "国务院关于修改和废止部分行政法规的决定",
+        "titleHighLight": null,
+        "busiType": "修改决定",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "0d96ea91aabd4f7c983f03fbe639b82b",
+        "title": "其他",
+        "titleHighLight": null,
+        "busiType": "其他",
+        "fileType": "pdf",
+        "titleHightLightList": null
+      }
+    ],
+    "flfg": null,
+    "flxz": "行政法规",
+    "zdjgName": "国务院",
+    "gbrq": "2026-01-30",
+    "sxrq": "2026-03-20",
+    "title": "森林病虫害防治条例",
+    "sxx": 3,
+    "content": null,
+    "xfFlag": 0
+  },
+  "fetch_time": "2026-11-26 10:44:46"
+}

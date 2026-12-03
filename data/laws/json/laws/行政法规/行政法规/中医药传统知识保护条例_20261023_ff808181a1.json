@@ -1,0 +1,52 @@
+{
+  "bbbs": "ff808181a144173201a1cea830bb7e40",
+  "title": "中医药传统知识保护条例",
+  "gbrq": "2026-10-23",
+  "sxrq": "2027-01-01",
+  "sxx": 4,
+  "zdjgName": "国务院",
+  "flxz": "行政法规",
+  "zdjgCodeId": 120,
+  "flfgCodeId": 210,
+  "detail": {
+    "bbbs": "ff808181a144173201a1cea830bb7e40",
+    "ossFile": {
+      "ossWordPath": "prod/20261023/e5fcab7e66e549bc82fa83a11090bd95.docx",
+      "ossWordOfdPath": "prod/20261023/e5fcab7e66e549bc82fa83a11090bd95.ofd",
+      "ossWordOfdSize": 98870,
+      "ossPdfPath": null,
+      "ossPdfOfdPath": null,
+      "ossPdfOfdSize": null
+    },
+    "xgwj": [],
+    "lsyg": null,
+    "xgzl": [
+      {
+        "fileId": "50c0dc0d052e40f3b32d19b378b4fb5a",
+        "title": "中华人民共和国国务院令第850号",
+        "titleHighLight": null,
+        "busiType": "国务院令",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "f1c79e040675411aa9964b299b6a686f",
+        "title": "其他",
+        "titleHighLight": null,
+        "busiType": "其他",
+        "fileType": "pdf",
+        "titleHightLightList": null
+      }
+    ],
+    "flfg": null,
+    "flxz": "行政法规",
+    "zdjgName": "国务院",
+    "gbrq": "2026-10-23",
+    "sxrq": "2027-01-01",
+    "title": "中医药传统知识保护条例",
+    "sxx": 4,
+    "content": null,
+    "xfFlag": 0
+  },
+  "fetch_time": "2026-11-26 10:44:19"
+}

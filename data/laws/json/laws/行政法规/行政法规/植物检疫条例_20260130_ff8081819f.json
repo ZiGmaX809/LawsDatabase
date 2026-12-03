@@ -1,0 +1,73 @@
+{
+  "bbbs": "ff8081819ff54ab801a0ae6a736b2ae6",
+  "title": "植物检疫条例",
+  "gbrq": "2026-01-30",
+  "sxrq": "2026-03-20",
+  "sxx": 3,
+  "zdjgName": "国务院",
+  "flxz": "行政法规",
+  "zdjgCodeId": 120,
+  "flfgCodeId": 210,
+  "detail": {
+    "bbbs": "ff8081819ff54ab801a0ae6a736b2ae6",
+    "ossFile": {
+      "ossWordPath": "prod/20260130/b0331ab433b843728988b947cf3346ef.docx",
+      "ossWordOfdPath": "prod/20260130/b0331ab433b843728988b947cf3346ef.ofd",
+      "ossWordOfdSize": 107157,
+      "ossPdfPath": null,
+      "ossPdfOfdPath": null,
+      "ossPdfOfdSize": null
+    },
+    "xgwj": [],
+    "lsyg": [
+      {
+        "bbbs": "ff8081819ff54ab801a0ae6a736b2ae6",
+        "title": "植物检疫条例",
+        "gbrq": "2026-01-30",
+        "highLight": true
+      },
+      {
+        "bbbs": "ff8080816f3cbb3c016f40e4004b0973",
+        "title": "植物检疫条例",
+        "gbrq": "2017-10-07",
+        "highLight": false
+      }
+    ],
+    "xgzl": [
+      {
+        "fileId": "5f6bf37c55574bc9a28d215f1c78dc69",
+        "title": "中华人民共和国国务院令第829号",
+        "titleHighLight": null,
+        "busiType": "国务院令",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "32efb243f7e54a0aabda13c0043b8d72",
+        "title": "国务院关于修改和废止部分行政法规的决定",
+        "titleHighLight": null,
+        "busiType": "修改决定",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "0b6770101728401c9187e20eaac6828c",
+        "title": "其他",
+        "titleHighLight": null,
+        "busiType": "其他",
+        "fileType": "pdf",
+        "titleHightLightList": null
+      }
+    ],
+    "flfg": null,
+    "flxz": "行政法规",
+    "zdjgName": "国务院",
+    "gbrq": "2026-01-30",
+    "sxrq": "2026-03-20",
+    "title": "植物检疫条例",
+    "sxx": 3,
+    "content": null,
+    "xfFlag": 0
+  },
+  "fetch_time": "2026-11-26 10:44:47"
+}

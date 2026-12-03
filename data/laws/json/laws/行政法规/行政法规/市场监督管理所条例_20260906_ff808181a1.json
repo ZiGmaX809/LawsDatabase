@@ -1,0 +1,52 @@
+{
+  "bbbs": "ff808181a1440cda01a1c4492a2640c3",
+  "title": "市场监督管理所条例",
+  "gbrq": "2026-09-06",
+  "sxrq": "2026-11-01",
+  "sxx": 3,
+  "zdjgName": "国务院",
+  "flxz": "行政法规",
+  "zdjgCodeId": 120,
+  "flfgCodeId": 210,
+  "detail": {
+    "bbbs": "ff808181a1440cda01a1c4492a2640c3",
+    "ossFile": {
+      "ossWordPath": "prod/20260906/9121e74f8b5f488baff12343a47a357f.docx",
+      "ossWordOfdPath": "prod/20260906/9121e74f8b5f488baff12343a47a357f.ofd",
+      "ossWordOfdSize": 69366,
+      "ossPdfPath": null,
+      "ossPdfOfdPath": null,
+      "ossPdfOfdSize": null
+    },
+    "xgwj": [],
+    "lsyg": null,
+    "xgzl": [
+      {
+        "fileId": "faa8437c905944b88b5599711e8a82b5",
+        "title": "中华人民共和国国务院令第846号",
+        "titleHighLight": null,
+        "busiType": "国务院令",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "c953f44569924a8d8b9531728862e888",
+        "title": "其他",
+        "titleHighLight": null,
+        "busiType": "其他",
+        "fileType": "pdf",
+        "titleHightLightList": null
+      }
+    ],
+    "flfg": null,
+    "flxz": "行政法规",
+    "zdjgName": "国务院",
+    "gbrq": "2026-09-06",
+    "sxrq": "2026-11-01",
+    "title": "市场监督管理所条例",
+    "sxx": 3,
+    "content": null,
+    "xfFlag": 0
+  },
+  "fetch_time": "2026-11-26 10:44:23"
+}

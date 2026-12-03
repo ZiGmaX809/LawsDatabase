@@ -1,0 +1,52 @@
+{
+  "bbbs": "ff8081819e48b493019ef8abe4021c0c",
+  "title": "国务院关于产业链供应链安全的规定",
+  "gbrq": "2026-03-31",
+  "sxrq": "2026-03-31",
+  "sxx": 3,
+  "zdjgName": "国务院",
+  "flxz": "行政法规",
+  "zdjgCodeId": 120,
+  "flfgCodeId": 210,
+  "detail": {
+    "bbbs": "ff8081819e48b493019ef8abe4021c0c",
+    "ossFile": {
+      "ossWordPath": "prod/20260331/f02a98ac6a6c464b91e785e69e844d52.docx",
+      "ossWordOfdPath": "prod/20260331/f02a98ac6a6c464b91e785e69e844d52.ofd",
+      "ossWordOfdSize": 83821,
+      "ossPdfPath": null,
+      "ossPdfOfdPath": null,
+      "ossPdfOfdSize": null
+    },
+    "xgwj": [],
+    "lsyg": null,
+    "xgzl": [
+      {
+        "fileId": "3565cca00ab34a1f84d07ee0a189e56d",
+        "title": "中华人民共和国国务院令第834号",
+        "titleHighLight": null,
+        "busiType": "国务院令",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "00fa48b675384767b3fc732b7f009c30",
+        "title": "其他",
+        "titleHighLight": null,
+        "busiType": "其他",
+        "fileType": "pdf",
+        "titleHightLightList": null
+      }
+    ],
+    "flfg": null,
+    "flxz": "行政法规",
+    "zdjgName": "国务院",
+    "gbrq": "2026-03-31",
+    "sxrq": "2026-03-31",
+    "title": "国务院关于产业链供应链安全的规定",
+    "sxx": 3,
+    "content": null,
+    "xfFlag": 0
+  },
+  "fetch_time": "2026-11-26 10:44:40"
+}

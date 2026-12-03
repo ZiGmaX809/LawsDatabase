@@ -1,0 +1,52 @@
+{
+  "bbbs": "ff8081819f12cdb7019f20e2bce8514c",
+  "title": "退役军人就业创业促进条例",
+  "gbrq": "2026-06-26",
+  "sxrq": "2026-08-01",
+  "sxx": 3,
+  "zdjgName": "国务院",
+  "flxz": "行政法规",
+  "zdjgCodeId": 120,
+  "flfgCodeId": 210,
+  "detail": {
+    "bbbs": "ff8081819f12cdb7019f20e2bce8514c",
+    "ossFile": {
+      "ossWordPath": "prod/20260626/9e3f30384ee04e0f80bf567303126489.docx",
+      "ossWordOfdPath": "prod/20260626/9e3f30384ee04e0f80bf567303126489.ofd",
+      "ossWordOfdSize": 124979,
+      "ossPdfPath": null,
+      "ossPdfOfdPath": null,
+      "ossPdfOfdSize": null
+    },
+    "xgwj": [],
+    "lsyg": null,
+    "xgzl": [
+      {
+        "fileId": "2964fd29abe54838a75ad5ac7135da02",
+        "title": "中华人民共和国国务院令第840号",
+        "titleHighLight": null,
+        "busiType": "国务院令",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "d27e321404254582850f46a5a2b05d5d",
+        "title": "其他",
+        "titleHighLight": null,
+        "busiType": "其他",
+        "fileType": "pdf",
+        "titleHightLightList": null
+      }
+    ],
+    "flfg": null,
+    "flxz": "行政法规",
+    "zdjgName": "国务院",
+    "gbrq": "2026-06-26",
+    "sxrq": "2026-08-01",
+    "title": "退役军人就业创业促进条例",
+    "sxx": 3,
+    "content": null,
+    "xfFlag": 0
+  },
+  "fetch_time": "2026-11-26 10:44:38"
+}

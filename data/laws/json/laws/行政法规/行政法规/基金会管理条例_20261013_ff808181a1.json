@@ -1,0 +1,65 @@
+{
+  "bbbs": "ff808181a1cf04ce01a1e8569ee15eaf",
+  "title": "基金会管理条例",
+  "gbrq": "2026-10-13",
+  "sxrq": "2027-01-01",
+  "sxx": 4,
+  "zdjgName": "国务院",
+  "flxz": "行政法规",
+  "zdjgCodeId": 120,
+  "flfgCodeId": 210,
+  "detail": {
+    "bbbs": "ff808181a1cf04ce01a1e8569ee15eaf",
+    "ossFile": {
+      "ossWordPath": "prod/20261013/4ca0a5dab2004ae0b78317828d40b357.docx",
+      "ossWordOfdPath": "prod/20261013/4ca0a5dab2004ae0b78317828d40b357.ofd",
+      "ossWordOfdSize": 199658,
+      "ossPdfPath": null,
+      "ossPdfOfdPath": null,
+      "ossPdfOfdSize": null
+    },
+    "xgwj": [],
+    "lsyg": [
+      {
+        "bbbs": "ff808181a1cf04ce01a1e8569ee15eaf",
+        "title": "基金会管理条例",
+        "gbrq": "2026-10-13",
+        "highLight": true
+      },
+      {
+        "bbbs": "ff8080816f3cbb3c016f40f192790d07",
+        "title": "基金会管理条例",
+        "gbrq": "2004-03-08",
+        "highLight": false
+      }
+    ],
+    "xgzl": [
+      {
+        "fileId": "b0bdc616b4914368b974197f691a091e",
+        "title": "中华人民共和国国务院令第848号",
+        "titleHighLight": null,
+        "busiType": "国务院令",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "a32ca03a3f7547abb064a7d64c206c1a",
+        "title": "其他",
+        "titleHighLight": null,
+        "busiType": "其他",
+        "fileType": "pdf",
+        "titleHightLightList": null
+      }
+    ],
+    "flfg": null,
+    "flxz": "行政法规",
+    "zdjgName": "国务院",
+    "gbrq": "2026-10-13",
+    "sxrq": "2027-01-01",
+    "title": "基金会管理条例",
+    "sxx": 4,
+    "content": null,
+    "xfFlag": 0
+  },
+  "fetch_time": "2026-11-26 10:44:21"
+}

@@ -589,6 +589,7 @@ def _print_usage():
     --init-db          初始化版本数据库
     --dedup            去重重命名
     --organize         整理到知识库目录
+    --reconvert        就地重转换已有 md（用当前算法重写正文，头部不变）
     --set-organized-dir PATH  设置整理目录
     --dry-run          预览模式
     --force            强制重新处理
@@ -616,6 +617,7 @@ def main():
     parser.add_argument("--init-db", action="store_true")
     parser.add_argument("--dedup", action="store_true")
     parser.add_argument("--organize", action="store_true")
+    parser.add_argument("--reconvert", action="store_true")
     parser.add_argument("--set-organized-dir", type=str, metavar="PATH")
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--force", action="store_true")
@@ -660,6 +662,9 @@ def main():
     if args.organize:
         downloader.organize_markdown_files(dry_run=args.dry_run)
         return 0
+    if args.reconvert:
+        stats = downloader.reconvert_markdown_files(dry_run=args.dry_run)
+        return 0 if stats.get("failed", 0) == 0 else 1
     if args.convert:
         downloader.convert_existing_docx()
         if downloader.organized_dir:

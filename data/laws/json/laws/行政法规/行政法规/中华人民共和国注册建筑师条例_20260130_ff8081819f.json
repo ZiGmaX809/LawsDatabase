@@ -1,0 +1,73 @@
+{
+  "bbbs": "ff8081819ff541ea01a0ae6f2e813c14",
+  "title": "中华人民共和国注册建筑师条例",
+  "gbrq": "2026-01-30",
+  "sxrq": "2026-03-20",
+  "sxx": 3,
+  "zdjgName": "国务院",
+  "flxz": "行政法规",
+  "zdjgCodeId": 120,
+  "flfgCodeId": 210,
+  "detail": {
+    "bbbs": "ff8081819ff541ea01a0ae6f2e813c14",
+    "ossFile": {
+      "ossWordPath": "prod/20260130/f3c83afaa0904d96bf8250b38461128b.docx",
+      "ossWordOfdPath": "prod/20260130/f3c83afaa0904d96bf8250b38461128b.ofd",
+      "ossWordOfdSize": 101083,
+      "ossPdfPath": null,
+      "ossPdfOfdPath": null,
+      "ossPdfOfdSize": null
+    },
+    "xgwj": [],
+    "lsyg": [
+      {
+        "bbbs": "ff8081819ff541ea01a0ae6f2e813c14",
+        "title": "中华人民共和国注册建筑师条例",
+        "gbrq": "2026-01-30",
+        "highLight": true
+      },
+      {
+        "bbbs": "ff8080816f3e98bd016f41d593c900eb",
+        "title": "中华人民共和国注册建筑师条例",
+        "gbrq": "2019-04-23",
+        "highLight": false
+      }
+    ],
+    "xgzl": [
+      {
+        "fileId": "2194d9d49a754aea8db74e64c5f9599e",
+        "title": "中华人民共和国国务院令第829号",
+        "titleHighLight": null,
+        "busiType": "国务院令",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "7defda11be4e4a1c9690dab509eaa389",
+        "title": "国务院关于修改和废止部分行政法规的决定",
+        "titleHighLight": null,
+        "busiType": "修改决定",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "a1beb0f114f94eae8af529ebc642ef5b",
+        "title": "其他",
+        "titleHighLight": null,
+        "busiType": "其他",
+        "fileType": "pdf",
+        "titleHightLightList": null
+      }
+    ],
+    "flfg": null,
+    "flxz": "行政法规",
+    "zdjgName": "国务院",
+    "gbrq": "2026-01-30",
+    "sxrq": "2026-03-20",
+    "title": "中华人民共和国注册建筑师条例",
+    "sxx": 3,
+    "content": null,
+    "xfFlag": 0
+  },
+  "fetch_time": "2026-11-26 10:44:44"
+}

@@ -1,0 +1,79 @@
+{
+  "bbbs": "ff8081819ff54ab801a0ae6c81b32b4a",
+  "title": "中华人民共和国标准化法实施条例",
+  "gbrq": "2026-01-30",
+  "sxrq": "2026-03-20",
+  "sxx": 3,
+  "zdjgName": "国务院",
+  "flxz": "行政法规",
+  "zdjgCodeId": 120,
+  "flfgCodeId": 210,
+  "detail": {
+    "bbbs": "ff8081819ff54ab801a0ae6c81b32b4a",
+    "ossFile": {
+      "ossWordPath": "prod/20260130/ef72e240ab0c4ebfac4c4319da59ad22.docx",
+      "ossWordOfdPath": "prod/20260130/ef72e240ab0c4ebfac4c4319da59ad22.ofd",
+      "ossWordOfdSize": 120332,
+      "ossPdfPath": null,
+      "ossPdfOfdPath": null,
+      "ossPdfOfdSize": null
+    },
+    "xgwj": [],
+    "lsyg": [
+      {
+        "bbbs": "ff8081819ff54ab801a0ae6c81b32b4a",
+        "title": "中华人民共和国标准化法实施条例",
+        "gbrq": "2026-01-30",
+        "highLight": true
+      },
+      {
+        "bbbs": "ff8081819c46f9bb019cd190f6816c84",
+        "title": "中华人民共和国标准化法实施条例",
+        "gbrq": "2024-03-10",
+        "highLight": false
+      },
+      {
+        "bbbs": "ff8080816f3e9784016f420a8cb50313",
+        "title": "中华人民共和国标准化法实施条例",
+        "gbrq": "1990-04-06",
+        "highLight": false
+      }
+    ],
+    "xgzl": [
+      {
+        "fileId": "862abf4d2e8b4dacb148e8d707167628",
+        "title": "中华人民共和国国务院令第829号",
+        "titleHighLight": null,
+        "busiType": "国务院令",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "c680d570b787479aa76374e3f12f7829",
+        "title": "国务院关于修改和废止部分行政法规的决定",
+        "titleHighLight": null,
+        "busiType": "修改决定",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "2678c9ccfae243be80ed0853f06e73e2",
+        "title": "其他",
+        "titleHighLight": null,
+        "busiType": "其他",
+        "fileType": "pdf",
+        "titleHightLightList": null
+      }
+    ],
+    "flfg": null,
+    "flxz": "行政法规",
+    "zdjgName": "国务院",
+    "gbrq": "2026-01-30",
+    "sxrq": "2026-03-20",
+    "title": "中华人民共和国标准化法实施条例",
+    "sxx": 3,
+    "content": null,
+    "xfFlag": 0
+  },
+  "fetch_time": "2026-11-26 10:44:43"
+}

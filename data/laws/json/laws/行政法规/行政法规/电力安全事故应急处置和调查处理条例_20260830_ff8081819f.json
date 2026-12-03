@@ -1,0 +1,52 @@
+{
+  "bbbs": "ff8081819ff541ea01a07eb41e2709fb",
+  "title": "电力安全事故应急处置和调查处理条例",
+  "gbrq": "2026-08-30",
+  "sxrq": "2027-01-01",
+  "sxx": 4,
+  "zdjgName": "国务院",
+  "flxz": "行政法规",
+  "zdjgCodeId": 120,
+  "flfgCodeId": 210,
+  "detail": {
+    "bbbs": "ff8081819ff541ea01a07eb41e2709fb",
+    "ossFile": {
+      "ossWordPath": "prod/20260830/6b273339fba84979a51055f17a5e405e.docx",
+      "ossWordOfdPath": "prod/20260830/6b273339fba84979a51055f17a5e405e.ofd",
+      "ossWordOfdSize": 185500,
+      "ossPdfPath": null,
+      "ossPdfOfdPath": null,
+      "ossPdfOfdSize": null
+    },
+    "xgwj": [],
+    "lsyg": null,
+    "xgzl": [
+      {
+        "fileId": "ad3798cd34494974b8af707e3ab1af1c",
+        "title": "中华人民共和国国务院令第845号",
+        "titleHighLight": null,
+        "busiType": "国务院令",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "a9c9465e50f8430ca7100670c73276f1",
+        "title": "其他",
+        "titleHighLight": null,
+        "busiType": "其他",
+        "fileType": "pdf",
+        "titleHightLightList": null
+      }
+    ],
+    "flfg": null,
+    "flxz": "行政法规",
+    "zdjgName": "国务院",
+    "gbrq": "2026-08-30",
+    "sxrq": "2027-01-01",
+    "title": "电力安全事故应急处置和调查处理条例",
+    "sxx": 4,
+    "content": null,
+    "xfFlag": 0
+  },
+  "fetch_time": "2026-11-26 10:44:24"
+}
