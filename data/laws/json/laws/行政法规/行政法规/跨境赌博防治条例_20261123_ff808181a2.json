@@ -1,0 +1,52 @@
+{
+  "bbbs": "ff808181a22bc96801a235931a2925d1",
+  "title": "跨境赌博防治条例",
+  "gbrq": "2026-11-23",
+  "sxrq": "2027-01-01",
+  "sxx": 4,
+  "zdjgName": "国务院",
+  "flxz": "行政法规",
+  "zdjgCodeId": 120,
+  "flfgCodeId": 210,
+  "detail": {
+    "bbbs": "ff808181a22bc96801a235931a2925d1",
+    "ossFile": {
+      "ossWordPath": "prod/20261123/ddac6fb17d354bc698b96679713a336f.docx",
+      "ossWordOfdPath": "prod/20261123/ddac6fb17d354bc698b96679713a336f.ofd",
+      "ossWordOfdSize": 120430,
+      "ossPdfPath": null,
+      "ossPdfOfdPath": null,
+      "ossPdfOfdSize": null
+    },
+    "xgwj": [],
+    "lsyg": null,
+    "xgzl": [
+      {
+        "fileId": "65e26ca1658d4d90a6d3744b7be6512a",
+        "title": "中华人民共和国国务院令第852号",
+        "titleHighLight": null,
+        "busiType": "国务院令",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "2fd27b1eded44a9fbdb1ce5d69217f08",
+        "title": "其他",
+        "titleHighLight": null,
+        "busiType": "其他",
+        "fileType": "pdf",
+        "titleHightLightList": null
+      }
+    ],
+    "flfg": null,
+    "flxz": "行政法规",
+    "zdjgName": "国务院",
+    "gbrq": "2026-11-23",
+    "sxrq": "2027-01-01",
+    "title": "跨境赌博防治条例",
+    "sxx": 4,
+    "content": null,
+    "xfFlag": 0
+  },
+  "fetch_time": "2026-12-04 10:05:58"
+}

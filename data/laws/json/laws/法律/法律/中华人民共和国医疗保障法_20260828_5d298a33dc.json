@@ -1,0 +1,116 @@
+{
+  "bbbs": "5d298a33dc474da595bf956cec680163",
+  "title": "中华人民共和国医疗保障法",
+  "gbrq": "2026-08-28",
+  "sxrq": "2027-01-01",
+  "sxx": 4,
+  "zdjgName": "全国人民代表大会常务委员会",
+  "flxz": "法律",
+  "zdjgCodeId": 110,
+  "flfgCodeId": 150,
+  "detail": {
+    "bbbs": "5d298a33dc474da595bf956cec680163",
+    "ossFile": {
+      "ossWordPath": "prod/20260828/27d531c35d1a4806b06a26100dc491a0.docx",
+      "ossWordOfdPath": "prod/20260828/27d531c35d1a4806b06a26100dc491a0.ofd",
+      "ossWordOfdSize": 153835,
+      "ossPdfPath": "prod/20260828/0ed9831989c04d2e9e85745d18d96fe4.pdf",
+      "ossPdfOfdPath": "prod/20260828/0ed9831989c04d2e9e85745d18d96fe4.ofd",
+      "ossPdfOfdSize": 701415
+    },
+    "xgwj": [],
+    "lsyg": null,
+    "xgzl": [
+      {
+        "fileId": "ed2aa9534e114be9951d05b13d9bf930",
+        "title": "中华人民共和国主席令（第八十号）",
+        "titleHighLight": null,
+        "busiType": "主席令",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "481e40a82f1f4049bea26e265423542d",
+        "title": "中华人民共和国主席令（第八十号）",
+        "titleHighLight": null,
+        "busiType": "主席令",
+        "fileType": "pdf",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "fbc74806ad8142f482fd21ac21e5182d",
+        "title": "关于《中华人民共和国医疗保障法（草案）》的说明",
+        "titleHighLight": null,
+        "busiType": "草案的说明",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "94639519a99a4e1e9bc63d0ea4414931",
+        "title": "关于《中华人民共和国医疗保障法（草案）》的说明",
+        "titleHighLight": null,
+        "busiType": "草案的说明",
+        "fileType": "pdf",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "340905a9ddf04491be3dfa44a31e48ca",
+        "title": "全国人民代表大会宪法和法律委员会关于《中华人民共和国医疗保障法（草案）》修改情况的汇报",
+        "titleHighLight": null,
+        "busiType": "修改情况的汇报",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "c406248d3bd24075b3138bc9f6f5fa81",
+        "title": "全国人民代表大会宪法和法律委员会关于《中华人民共和国医疗保障法（草案）》修改情况的汇报",
+        "titleHighLight": null,
+        "busiType": "修改情况的汇报",
+        "fileType": "pdf",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "702766d07faa46829f1e33c4bcfa747e",
+        "title": "全国人民代表大会宪法和法律委员会关于《中华人民共和国医疗保障法（草案）》审议结果的报告",
+        "titleHighLight": null,
+        "busiType": "审议结果的报告",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "41466d27450e4d009d14d84712c4ecd5",
+        "title": "全国人民代表大会宪法和法律委员会关于《中华人民共和国医疗保障法（草案）》审议结果的报告",
+        "titleHighLight": null,
+        "busiType": "审议结果的报告",
+        "fileType": "pdf",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "a2642b1e2f57490e97bc029840984490",
+        "title": "全国人民代表大会宪法和法律委员会关于《中华人民共和国医疗保障法（草案三次审议稿）》修改意见的报告",
+        "titleHighLight": null,
+        "busiType": "修改意见的报告",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "d212a113d4574630999fababef30fa27",
+        "title": "全国人民代表大会宪法和法律委员会关于《中华人民共和国医疗保障法（草案三次审议稿）》修改意见的报告",
+        "titleHighLight": null,
+        "busiType": "修改意见的报告",
+        "fileType": "pdf",
+        "titleHightLightList": null
+      }
+    ],
+    "flfg": null,
+    "flxz": "法律",
+    "zdjgName": "全国人民代表大会常务委员会",
+    "gbrq": "2026-08-28",
+    "sxrq": "2027-01-01",
+    "title": "中华人民共和国医疗保障法",
+    "sxx": 4,
+    "content": null,
+    "xfFlag": 0
+  },
+  "fetch_time": "2026-12-04 10:05:45"
+}

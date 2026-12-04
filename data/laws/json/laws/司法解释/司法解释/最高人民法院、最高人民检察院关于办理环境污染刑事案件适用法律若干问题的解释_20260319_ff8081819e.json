@@ -1,0 +1,71 @@
+{
+  "bbbs": "ff8081819e48b44c019e5e53da2a4a6c",
+  "title": "最高人民法院、最高人民检察院关于办理环境污染刑事案件适用法律若干问题的解释",
+  "gbrq": "2026-03-19",
+  "sxrq": "2026-03-30",
+  "sxx": 2,
+  "zdjgName": "最高人民法院、最高人民检察院",
+  "flxz": "司法解释",
+  "zdjgCodeId": 160,
+  "flfgCodeId": 340,
+  "detail": {
+    "bbbs": "ff8081819e48b44c019e5e53da2a4a6c",
+    "ossFile": {
+      "ossWordPath": "prod/20260319/152e3b6966014d6899895634d29c2f11.docx",
+      "ossWordOfdPath": "prod/20260319/152e3b6966014d6899895634d29c2f11.ofd",
+      "ossWordOfdSize": 144950,
+      "ossPdfPath": null,
+      "ossPdfOfdPath": null,
+      "ossPdfOfdSize": null
+    },
+    "xgwj": [],
+    "lsyg": [
+      {
+        "bbbs": "ff8081819ff54ab801a0cd21c79c58e7",
+        "title": "最高人民法院、最高人民检察院关于办理环境污染刑事案件适用法律若干问题的解释",
+        "gbrq": "2026-08-05",
+        "highLight": false
+      },
+      {
+        "bbbs": "ff8081819e48b44c019e5e53da2a4a6c",
+        "title": "最高人民法院、最高人民检察院关于办理环境污染刑事案件适用法律若干问题的解释",
+        "gbrq": "2026-03-19",
+        "highLight": true
+      },
+      {
+        "bbbs": "ff8081818a22132f018acf18bb7a223f",
+        "title": "最高人民法院、最高人民检察院关于办理环境污染刑事案件适用法律若干问题的解释",
+        "gbrq": "2023-08-08",
+        "highLight": false
+      }
+    ],
+    "xgzl": [
+      {
+        "fileId": "2e3502cc094c49c6a559aff79d45ee64",
+        "title": "法释2026-4公告",
+        "titleHighLight": null,
+        "busiType": "公告",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "76864a782e9e499d888333512395d602",
+        "title": "最高人民法院、最高人民检察院关于修改《最高人民法院、最高人民检察院关于办理环境污染刑事案件适用法律若干问题的解释》的决定",
+        "titleHighLight": null,
+        "busiType": "修改决定",
+        "fileType": "docx",
+        "titleHightLightList": null
+      }
+    ],
+    "flfg": null,
+    "flxz": "司法解释",
+    "zdjgName": "最高人民法院、最高人民检察院",
+    "gbrq": "2026-03-19",
+    "sxrq": "2026-03-30",
+    "title": "最高人民法院、最高人民检察院关于办理环境污染刑事案件适用法律若干问题的解释",
+    "sxx": 2,
+    "content": null,
+    "xfFlag": 0
+  },
+  "fetch_time": "2026-12-04 10:06:09"
+}

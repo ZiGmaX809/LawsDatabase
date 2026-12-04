@@ -1,0 +1,105 @@
+{
+  "bbbs": "116cf24403c84d5b9216e54e6db9886e",
+  "title": "全国人民代表大会常务委员会关于修改《中华人民共和国注册会计师法》的决定",
+  "gbrq": "2026-06-26",
+  "sxrq": "2027-01-01",
+  "sxx": null,
+  "zdjgName": "全国人民代表大会常务委员会",
+  "flxz": "修改、废止的决定",
+  "zdjgCodeId": 110,
+  "flfgCodeId": 200,
+  "detail": {
+    "bbbs": "116cf24403c84d5b9216e54e6db9886e",
+    "ossFile": {
+      "ossWordPath": "prod/20260626/facfe961d00545e396f0fc74c8a7bffe.docx",
+      "ossWordOfdPath": "prod/20260626/facfe961d00545e396f0fc74c8a7bffe.ofd",
+      "ossWordOfdSize": 125002,
+      "ossPdfPath": "prod/20260626/4d9f19acebb04e1a89c217ef8d612c26.pdf",
+      "ossPdfOfdPath": "prod/20260626/4d9f19acebb04e1a89c217ef8d612c26.ofd",
+      "ossPdfOfdSize": 732785
+    },
+    "xgwj": [],
+    "lsyg": null,
+    "xgzl": [
+      {
+        "fileId": "e93d7a8773c54743a9be101b0fb0998e",
+        "title": "中华人民共和国主席令（第七十八号）",
+        "titleHighLight": null,
+        "busiType": "主席令",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "78193cc8b6e34fadb267d489a6d09fee",
+        "title": "中华人民共和国主席令（第七十八号）",
+        "titleHighLight": null,
+        "busiType": "主席令",
+        "fileType": "pdf",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "05729982be5940dc9fd6718bbcaf77bd",
+        "title": "关于《中华人民共和国注册会计师法（修正草案）》的说明",
+        "titleHighLight": null,
+        "busiType": "草案的说明",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "1ddf453b57204a61aed5e569fe0a7557",
+        "title": "关于《中华人民共和国注册会计师法（修正草案）》的说明",
+        "titleHighLight": null,
+        "busiType": "草案的说明",
+        "fileType": "pdf",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "c96da52621294a99b45bd91e90d0a74a",
+        "title": "全国人民代表大会宪法和法律委员会关于《中华人民共和国注册会计师法（修正草案）》审议结果的报告",
+        "titleHighLight": null,
+        "busiType": "审议结果的报告",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "d03d962a421d40ac91784cb852e37b01",
+        "title": "全国人民代表大会宪法和法律委员会关于《中华人民共和国注册会计师法（修正草案）》审议结果的报告",
+        "titleHighLight": null,
+        "busiType": "审议结果的报告",
+        "fileType": "pdf",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "42197ccc3dfd4142bf809232b7c35b61",
+        "title": "全国人民代表大会宪法和法律委员会关于《全国人民代表大会常务委员会关于修改〈中华人民共和国注册会计师法〉的决定（草案）》修改意见的报告",
+        "titleHighLight": null,
+        "busiType": "修改意见的报告",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "fbe3486a45ae48f49289050e7e6c03ea",
+        "title": "全国人民代表大会宪法和法律委员会关于《全国人民代表大会常务委员会关于修改〈中华人民共和国注册会计师法〉的决定（草案）》修改意见的报告",
+        "titleHighLight": null,
+        "busiType": "修改意见的报告",
+        "fileType": "pdf",
+        "titleHightLightList": null
+      }
+    ],
+    "flfg": [
+      {
+        "bbbs": "2c909fdd678bf17901678bf77d590749",
+        "title": "中华人民共和国注册会计师法"
+      }
+    ],
+    "flxz": "修改、废止的决定",
+    "zdjgName": "全国人民代表大会常务委员会",
+    "gbrq": "2026-06-26",
+    "sxrq": "2027-01-01",
+    "title": "全国人民代表大会常务委员会关于修改《中华人民共和国注册会计师法》的决定",
+    "sxx": null,
+    "content": null,
+    "xfFlag": 0
+  },
+  "fetch_time": "2026-12-04 10:05:47"
+}

@@ -1,0 +1,105 @@
+{
+  "bbbs": "3e408544a9c8461194cf7b0a45b20b23",
+  "title": "全国人民代表大会常务委员会关于修改《中华人民共和国律师法》的决定",
+  "gbrq": "2026-08-28",
+  "sxrq": "2026-09-01",
+  "sxx": null,
+  "zdjgName": "全国人民代表大会常务委员会",
+  "flxz": "修改、废止的决定",
+  "zdjgCodeId": 110,
+  "flfgCodeId": 200,
+  "detail": {
+    "bbbs": "3e408544a9c8461194cf7b0a45b20b23",
+    "ossFile": {
+      "ossWordPath": "prod/20260828/1d50520fd7704ce197409b8ded9d5c57.docx",
+      "ossWordOfdPath": "prod/20260828/1d50520fd7704ce197409b8ded9d5c57.ofd",
+      "ossWordOfdSize": 78214,
+      "ossPdfPath": "prod/20260828/21454378b509477abb934b7c0467d9a0.pdf",
+      "ossPdfOfdPath": "prod/20260828/21454378b509477abb934b7c0467d9a0.ofd",
+      "ossPdfOfdSize": 669796
+    },
+    "xgwj": [],
+    "lsyg": null,
+    "xgzl": [
+      {
+        "fileId": "84d219b7308849e78f71bf66e6467835",
+        "title": "中华人民共和国主席令（第八十四号）",
+        "titleHighLight": null,
+        "busiType": "主席令",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "9abe7a4edf9e4c3ca37568ccbf035b9b",
+        "title": "中华人民共和国主席令（第八十四号）",
+        "titleHighLight": null,
+        "busiType": "主席令",
+        "fileType": "pdf",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "50475d8c11684c2eab204062843f3925",
+        "title": "关于《中华人民共和国律师法（修正草案）》的说明",
+        "titleHighLight": null,
+        "busiType": "草案的说明",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "0c33be8cf37045569889e02a1b2933ca",
+        "title": "关于《中华人民共和国律师法（修正草案）》的说明",
+        "titleHighLight": null,
+        "busiType": "草案的说明",
+        "fileType": "pdf",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "f0d393c0483d46ba878165ae549f951a",
+        "title": "全国人民代表大会宪法和法律委员会关于《中华人民共和国律师法（修正草案）》审议结果的报告",
+        "titleHighLight": null,
+        "busiType": "审议结果的报告",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "424b1ede868f41048ceb7a50121bbb9c",
+        "title": "全国人民代表大会宪法和法律委员会关于《中华人民共和国律师法（修正草案）》审议结果的报告",
+        "titleHighLight": null,
+        "busiType": "审议结果的报告",
+        "fileType": "pdf",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "bf01b1f06c89475d9b8398273f6695d8",
+        "title": "全国人民代表大会宪法和法律委员会关于《全国人民代表大会常务委员会关于修改〈中华人民共和国律师法〉的决定（草案）》修改意见的报告",
+        "titleHighLight": null,
+        "busiType": "修改意见的报告",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "e22583593d8a4d14ba0267aa77e35eeb",
+        "title": "全国人民代表大会宪法和法律委员会关于《全国人民代表大会常务委员会关于修改〈中华人民共和国律师法〉的决定（草案）》修改意见的报告",
+        "titleHighLight": null,
+        "busiType": "修改意见的报告",
+        "fileType": "pdf",
+        "titleHightLightList": null
+      }
+    ],
+    "flfg": [
+      {
+        "bbbs": "2c909fdd678bf17901678bf867e80a55",
+        "title": "中华人民共和国律师法"
+      }
+    ],
+    "flxz": "修改、废止的决定",
+    "zdjgName": "全国人民代表大会常务委员会",
+    "gbrq": "2026-08-28",
+    "sxrq": "2026-09-01",
+    "title": "全国人民代表大会常务委员会关于修改《中华人民共和国律师法》的决定",
+    "sxx": null,
+    "content": null,
+    "xfFlag": 0
+  },
+  "fetch_time": "2026-12-04 10:05:46"
+}

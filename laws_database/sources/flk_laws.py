@@ -46,14 +46,39 @@ from laws_database.sources.law_versions_db import (
     extract_year,
 )
 
-# 法律分类定义（flfgCodeId 来自 API，每个分类对应固定 ID）
+# 法律分类定义（flfgCodeId 来自 API 分类树，每个分类对应一组子节点 ID）
+#
+# ⚠️ FLK 于 2026-03-31 前后改版了分类树：
+#   - 旧接口中「法律」大类 = 单一 ID 120（当时约 675 条），现已拆为 12 个子节点；
+#   - 改版后 120 仅指「民商法」子类（约 47 条），若继续沿用旧 ID，增量抓取
+#     只能看到民商法，漏掉其余子类的新法/新版本（日志可证：2026-03-17 时
+#     法律分类 total=675，2026-03-31 起骤降为 46/47）。
+#
+# 因此每个分类的 flfgCodeId 是「子节点 ID 列表」：该接口原生支持一次传多
+# 个 ID 合并检索与分页（实测 total 等于各子节点 total 之和），get_law_list
+# 会把整组 ID 原样传给接口。分类中文名保持不变，落盘目录结构与历史数据
+# 一致（一级目录用分类 name，二级目录按每条记录自身的 flxz 展开）。
+#
+# 节点清单（2026-12-04 实测 total，合并检索 total 与各子节点之和一致）：
+#   宪法: 100(7)
+#   法律: 110 宪法相关法(79)  120 民商法(47)    130 行政法(115)
+#         140 经济法(114)     150 社会法(46)    155 资源环境法(54)
+#         160 刑事法(11)      170 诉讼与非诉讼程序法(16)
+#         180 法律解释(27)    190 有关法律问题和重大问题的决定(188)
+#         195 修正案(12)      200 修改、废止的决定(31)    合计 740
+#   行政法规: 210(839)      监察法规: 220(3)
+#   地方性法规: 230(约2.4万) 310(2066) —— 体量大且 --all 默认排除，映射不保证穷尽
+#   司法解释: 320 最高法(718) 330 最高检(46) 340 其他/联合发布(94) 合计 858
 LAW_CATEGORIES = {
-    "constitution": {"name": "宪法", "flfgCodeId": 100},
-    "law": {"name": "法律", "flfgCodeId": 120},
-    "administrative_regulation": {"name": "行政法规", "flfgCodeId": 210},
-    "supervision_regulation": {"name": "监察法规", "flfgCodeId": 220},
-    "local_regulation": {"name": "地方法规", "flfgCodeId": 310},
-    "judicial_interpretation": {"name": "司法解释", "flfgCodeId": 320},
+    "constitution": {"name": "宪法", "flfgCodeId": [100]},
+    "law": {
+        "name": "法律",
+        "flfgCodeId": [110, 120, 130, 140, 150, 155, 160, 170, 180, 190, 195, 200],
+    },
+    "administrative_regulation": {"name": "行政法规", "flfgCodeId": [210]},
+    "supervision_regulation": {"name": "监察法规", "flfgCodeId": [220]},
+    "local_regulation": {"name": "地方法规", "flfgCodeId": [230, 310]},
+    "judicial_interpretation": {"name": "司法解释", "flfgCodeId": [320, 330, 340]},
 }
 
 # API 端点配置
@@ -65,6 +90,35 @@ API_ENDPOINTS = {
 
 # 代理配置（如需使用代理，修改此处）
 PROXIES = None
+
+
+def build_search_payload(flfg_code_ids, page: int, page_size: int) -> Dict:
+    """
+    构建法律列表检索接口（/law-search/search/list）的请求体。
+
+    Args:
+        flfg_code_ids: 分类子节点 ID 列表（API 原生支持多 ID 合并检索与分页）。
+        page: 页码（从 1 开始）。
+        page_size: 每页数量。
+
+    Returns:
+        可直接作为 JSON body POST 的请求字典。默认不带任何过滤条件
+        （时效性/生效日期/检索词均为空），按公布日期倒序排列。
+    """
+    return {
+        "searchRange": 1,
+        "sxrq": [],
+        "gbrq": [],
+        "searchType": 2,
+        "sxx": [],
+        "gbrqYear": [],
+        "flfgCodeId": list(flfg_code_ids),
+        "zdjgCodeId": [],
+        "searchContent": "",
+        "orderByParam": {"order": "-1", "sort": ""},
+        "pageNum": page,
+        "pageSize": page_size,
+    }
 
 
 class FLKDownloader(FLKBatchOps):
@@ -298,20 +352,8 @@ class FLKDownloader(FLKBatchOps):
             return None
 
         category = LAW_CATEGORIES[category_key]
-        payload = {
-            "searchRange": 1,
-            "sxrq": [],
-            "gbrq": [],
-            "searchType": 2,
-            "sxx": [],
-            "gbrqYear": [],
-            "flfgCodeId": [category["flfgCodeId"]],
-            "zdjgCodeId": [],
-            "searchContent": "",
-            "orderByParam": {"order": "-1", "sort": ""},
-            "pageNum": page,
-            "pageSize": self.page_size,
-        }
+        # flfgCodeId 现为子节点 ID 列表（分类树改版后一个分类对应多个 ID）
+        payload = build_search_payload(category["flfgCodeId"], page, self.page_size)
 
         url = f"{API_BASE}{API_ENDPOINTS['search_list']}"
         try:

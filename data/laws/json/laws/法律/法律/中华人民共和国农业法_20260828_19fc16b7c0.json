@@ -1,0 +1,113 @@
+{
+  "bbbs": "19fc16b7c020430a9b82aa139f26b8cc",
+  "title": "中华人民共和国农业法",
+  "gbrq": "2026-08-28",
+  "sxrq": "2027-01-01",
+  "sxx": 4,
+  "zdjgName": "全国人民代表大会常务委员会",
+  "flxz": "法律",
+  "zdjgCodeId": 110,
+  "flfgCodeId": 140,
+  "detail": {
+    "bbbs": "19fc16b7c020430a9b82aa139f26b8cc",
+    "ossFile": {
+      "ossWordPath": "prod/20260828/3b895835bfd74b4ba27e9aa80664bda7.docx",
+      "ossWordOfdPath": "prod/20260828/3b895835bfd74b4ba27e9aa80664bda7.ofd",
+      "ossWordOfdSize": 265825,
+      "ossPdfPath": "prod/20260828/bb4d22fa001d4a98ae78ddfeb01f22f9.pdf",
+      "ossPdfOfdPath": "prod/20260828/bb4d22fa001d4a98ae78ddfeb01f22f9.ofd",
+      "ossPdfOfdSize": 764187
+    },
+    "xgwj": [],
+    "lsyg": [
+      {
+        "bbbs": "19fc16b7c020430a9b82aa139f26b8cc",
+        "title": "中华人民共和国农业法",
+        "gbrq": "2026-08-28",
+        "highLight": true
+      },
+      {
+        "bbbs": "2c909fdd678bf17901678bf74e1106bd",
+        "title": "中华人民共和国农业法",
+        "gbrq": "2012-12-28",
+        "highLight": false
+      }
+    ],
+    "xgzl": [
+      {
+        "fileId": "3cde1545902943eda9351c8b4e2084f2",
+        "title": "中华人民共和国主席令（第八十二号）",
+        "titleHighLight": null,
+        "busiType": "主席令",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "1ac108d92106483482987af88e5aa14d",
+        "title": "中华人民共和国主席令（第八十二号）",
+        "titleHighLight": null,
+        "busiType": "主席令",
+        "fileType": "pdf",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "bb99cbbfe5034d1c80884d33a1154fd8",
+        "title": "关于《中华人民共和国农业法（修订草案）》的说明",
+        "titleHighLight": null,
+        "busiType": "草案的说明",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "e845ab39426449c29d184f637e03ad7d",
+        "title": "关于《中华人民共和国农业法（修订草案）》的说明",
+        "titleHighLight": null,
+        "busiType": "草案的说明",
+        "fileType": "pdf",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "60782e173e2f4ac29b98f73dbcebfa41",
+        "title": "全国人民代表大会宪法和法律委员会关于《中华人民共和国农业法（修订草案）》审议结果的报告",
+        "titleHighLight": null,
+        "busiType": "审议结果的报告",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "5695ae549eef4a5980fa4e9ab407a560",
+        "title": "全国人民代表大会宪法和法律委员会关于《中华人民共和国农业法（修订草案）》审议结果的报告",
+        "titleHighLight": null,
+        "busiType": "审议结果的报告",
+        "fileType": "pdf",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "a37ca7ab9e36404ea380b579ef2d6138",
+        "title": "全国人民代表大会宪法和法律委员会关于《中华人民共和国农业法（修订草案二次审议稿）》修改意见的报告",
+        "titleHighLight": null,
+        "busiType": "修改意见的报告",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "7ca18e30b4614e43a2b2f3b48a06a80f",
+        "title": "全国人民代表大会宪法和法律委员会关于《中华人民共和国农业法（修订草案二次审议稿）》修改意见的报告",
+        "titleHighLight": null,
+        "busiType": "修改意见的报告",
+        "fileType": "pdf",
+        "titleHightLightList": null
+      }
+    ],
+    "flfg": null,
+    "flxz": "法律",
+    "zdjgName": "全国人民代表大会常务委员会",
+    "gbrq": "2026-08-28",
+    "sxrq": "2027-01-01",
+    "title": "中华人民共和国农业法",
+    "sxx": 4,
+    "content": null,
+    "xfFlag": 0
+  },
+  "fetch_time": "2026-12-04 10:05:44"
+}

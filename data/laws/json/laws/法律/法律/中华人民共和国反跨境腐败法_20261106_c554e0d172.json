@@ -1,0 +1,68 @@
+{
+  "bbbs": "c554e0d172b24782b66125d58760a128",
+  "title": "中华人民共和国反跨境腐败法",
+  "gbrq": "2026-11-06",
+  "sxrq": "2026-11-06",
+  "sxx": 3,
+  "zdjgName": "全国人民代表大会常务委员会",
+  "flxz": "法律",
+  "zdjgCodeId": 110,
+  "flfgCodeId": 110,
+  "detail": {
+    "bbbs": "c554e0d172b24782b66125d58760a128",
+    "ossFile": {
+      "ossWordPath": "prod/20261106/576f7d5af932469a9626458de83c1a92.docx",
+      "ossWordOfdPath": "prod/20261106/576f7d5af932469a9626458de83c1a92.ofd",
+      "ossWordOfdSize": 159126,
+      "ossPdfPath": null,
+      "ossPdfOfdPath": null,
+      "ossPdfOfdSize": null
+    },
+    "xgwj": [],
+    "lsyg": null,
+    "xgzl": [
+      {
+        "fileId": "af6a83b64b2d4fad92ded00ac04ca41b",
+        "title": "中华人民共和国主席令（第八十九号）",
+        "titleHighLight": null,
+        "busiType": "主席令",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "a0e4641e44224061b01340d3a349c576",
+        "title": "关于《中华人民共和国反跨境腐败法（草案）》的说明",
+        "titleHighLight": null,
+        "busiType": "草案的说明",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "7543835e3dbd4754b9e16dc771de6626",
+        "title": "全国人民代表大会宪法和法律委员会关于《中华人民共和国反跨境腐败法（草案）》审议结果的报告",
+        "titleHighLight": null,
+        "busiType": "审议结果的报告",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "acc200a61f504c3cb07c5421cc5e7191",
+        "title": "全国人民代表大会宪法和法律委员会关于《中华人民共和国反跨境腐败法（草案二次审议稿）》修改意见的报告",
+        "titleHighLight": null,
+        "busiType": "修改意见的报告",
+        "fileType": "docx",
+        "titleHightLightList": null
+      }
+    ],
+    "flfg": null,
+    "flxz": "法律",
+    "zdjgName": "全国人民代表大会常务委员会",
+    "gbrq": "2026-11-06",
+    "sxrq": "2026-11-06",
+    "title": "中华人民共和国反跨境腐败法",
+    "sxx": 3,
+    "content": null,
+    "xfFlag": 0
+  },
+  "fetch_time": "2026-12-04 10:05:40"
+}

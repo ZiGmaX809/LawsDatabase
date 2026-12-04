@@ -1,0 +1,76 @@
+{
+  "bbbs": "a711cf1a9af74d86a414ed5d760378f2",
+  "title": "中华人民共和国南极活动与环境保护法",
+  "gbrq": "2026-11-06",
+  "sxrq": "2027-01-01",
+  "sxx": 4,
+  "zdjgName": "全国人民代表大会常务委员会",
+  "flxz": "法律",
+  "zdjgCodeId": 110,
+  "flfgCodeId": 155,
+  "detail": {
+    "bbbs": "a711cf1a9af74d86a414ed5d760378f2",
+    "ossFile": {
+      "ossWordPath": "prod/20261106/c5d07223155946c286ebebbe72f2ac4f.docx",
+      "ossWordOfdPath": "prod/20261106/c5d07223155946c286ebebbe72f2ac4f.ofd",
+      "ossWordOfdSize": 163130,
+      "ossPdfPath": null,
+      "ossPdfOfdPath": null,
+      "ossPdfOfdSize": null
+    },
+    "xgwj": [],
+    "lsyg": null,
+    "xgzl": [
+      {
+        "fileId": "e3a62aa13ca949a3bd6c38ce0bc4dd7b",
+        "title": "中华人民共和国主席令（第八十七号）",
+        "titleHighLight": null,
+        "busiType": "主席令",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "86d136f63f7d4632a3d98f6d2a8b0e36",
+        "title": "关于《中华人民共和国南极活动与环境保护法（草案）》的说明",
+        "titleHighLight": null,
+        "busiType": "草案的说明",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "fa7560c2a59542f18d144fb27db061a6",
+        "title": "全国人民代表大会宪法和法律委员会关于《中华人民共和国南极活动与环境保护法（草案）》修改情况的汇报",
+        "titleHighLight": null,
+        "busiType": "修改情况的汇报",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "3b33ebcc0a4c447c9f040467073303cb",
+        "title": "全国人民代表大会宪法和法律委员会关于《中华人民共和国南极活动与环境保护法（草案）》审议结果的报告",
+        "titleHighLight": null,
+        "busiType": "审议结果的报告",
+        "fileType": "docx",
+        "titleHightLightList": null
+      },
+      {
+        "fileId": "3a16def1759d4205b6b19e5a3f17164f",
+        "title": "全国人民代表大会宪法和法律委员会关于《中华人民共和国南极活动与环境保护法（草案三次审议稿）》修改意见的报告",
+        "titleHighLight": null,
+        "busiType": "修改意见的报告",
+        "fileType": "docx",
+        "titleHightLightList": null
+      }
+    ],
+    "flfg": null,
+    "flxz": "法律",
+    "zdjgName": "全国人民代表大会常务委员会",
+    "gbrq": "2026-11-06",
+    "sxrq": "2027-01-01",
+    "title": "中华人民共和国南极活动与环境保护法",
+    "sxx": 4,
+    "content": null,
+    "xfFlag": 0
+  },
+  "fetch_time": "2026-12-04 10:05:42"
+}
